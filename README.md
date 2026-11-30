@@ -13,7 +13,20 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Pipeline Run (November 27, 2026) & Audit Highlights
+### 🌟 Latest Pipeline Run (December 1, 2026) & Audit Highlights
+- **🚨 Urgent Assessment Action Identified (Inbox Audit)**:
+  - **GSK Digital Assessment — Engineering Graduate Programme, Pakistan, 2027** (`Workday GSK`, Gmail Message ID `1a21dd6643b849f1`, sent Fri Nov 27, 2026): SHL Digital Assessment invite received with a **7-day deadline (due Friday, December 4, 2026)**.
+  - **0 new return offers / job offers** in the last 14 days (most recent offer on record: *CodeAlpha Internship Offer Letter*, Oct 31, 2026). No new Mail Delivery Subsystem bounces since Nov 25 (`career@crovateoffshore.com`).
+  - **Auto-Upgraded Indeed Confirmation (`job_073`)**: Reconciled verified `Indeed Apply` confirmation email (`1a21b2364efe0e7a`, Fri Nov 27, 2026) and upgraded **Technoholic Advance Solutions** (*Full Stack Developer*, Karachi) from `READY_FOR_FINAL_SUBMISSION` to `APPLIED` (`CONFIRMED_SUBMITTED`).
+- **Live Multi-Channel Submissions Executed (December 1, 2026)**:
+  - **Channel 1 — Direct Recruiter Email to Paramount Elance (`job_077`)**: Inspected *Full Stack Developer* (`1–3 yrs` exp, Karachi Hybrid/Remote — [Job ID: 4493874419](https://www.linkedin.com/jobs/view/4493874419/)). LinkedIn Easy Apply was closed, but the JD explicitly instructed emailing `support@paramountelance.com` with CV, GitHub, and a short note on a proud project. Dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` via Gmail CLI (Verified Message ID: `1a22ede792921bfd`, `data/proofs/job_077/`).
+  - **Channel 2 — LinkedIn Easy Apply to Meridian Review Group (`job_078`)**: Verified *Software Engineer* (`<= 1 yr` eligible, Remote — [Job ID: 4493404001](https://www.linkedin.com/jobs/view/4493404001/)). Submitted live via LinkedIn Easy Apply with `Areeb_Azhar_Full_Stack_Web_CV.pdf` and verified confirmation modal (`"Your application was sent to Meridian Review Group!"`, `data/proofs/job_078/`).
+- **5 New Verified Closed Posting Audits & Strict Disqualifications**:
+  - Audited and captured real browser screenshots for **PayOn** (*Software Engineering & IT Interns / Trainees*, `job_079`), **Techno Channels** (*AI Engineer*, `job_080`, `2+ yrs` — skipped `hr@technochannels.com`), **Rendream** (*AI/CV Engineer ONNX*, `job_081`, `5+ yrs`), **ADEPTS** (*Full Stack Developer*, `job_082`, `2–5 yrs` — skipped `hr@taxadepts.com`), and **Xorora** (*Frontend & Shopify Developer*, `job_083`, removed posting).
+  - Live JD inspection strictly disqualified **BGBx** (`2–3 yrs`), **Systems Limited Flutter** (`4–5 yrs`), **CCRIPT** (`Mid to senior`), **Datamatics Technologies** (`5+ yrs SWE / 2+ yrs AI`), and **TSS Pakistan Teamtailor AI Engineer** (`3–4 yrs`).
+- **Updated Live Dashboard Metrics**: **11 Genuine Applications Submitted** (`8 APPLIED` + `4 APPLIED_VIA_DIRECT_EMAIL`, net 11 active), **2 Action Needed / Portals** (`Mindstorm Studios`, `Soliton Technologies`), **18 Closed / Moved On Audits**, **431 Opportunities Analyzed**.
+
+### 🌟 Previous Pipeline Run (November 27, 2026) & Audit Highlights
 - **24-Hour Live Gmail Alert Ingestion, Deduplication & Multi-Channel Dispatch**:
   - Audited 66 opportunities across LinkedIn, Glassdoor, and Teamtailor alerts received in the last 24 hours (no new Indeed alerts in window; 1 duplicate skipped: `4492185272` Navigator HR). Total scanned pipeline expanded from 350 to **413 opportunities**.
   - **Direct Recruiter Email Dispatched to TEKXS (`job_069`)**: Verified *Software Engineer* (`1 to 4 years` exp, Lahore — [Job ID: 4494908932](https://www.linkedin.com/jobs/view/4494908932/)) via live LinkedIn inspection; dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` directly to `hr@tekxs.com` with subject `"Software Engineer"` via Gmail CLI (Verified Message ID: `1a21b004c32994f9`, `data/proofs/job_069/`).

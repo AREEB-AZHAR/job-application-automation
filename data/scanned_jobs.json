@@ -7154,5 +7154,85 @@
     "domain": "full_stack",
     "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
     "scanned_at": "2026-11-18T09:00:24.815897"
+  },
+  {
+    "company": "Paramount Elance",
+    "title": "Full Stack Developer",
+    "location": "Karachi, Pakistan (Hybrid/Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4493874419",
+    "source": "LinkedIn Alerts",
+    "status": "APPLIED_VIA_DIRECT_EMAIL",
+    "reason": "Eligible (1-3 yrs); direct email sent to support@paramountelance.com (1a22ede792921bfd)",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "Meridian Review Group (British Business Review)",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://www.linkedin.com/jobs/view/4493404001",
+    "source": "LinkedIn Alerts",
+    "status": "APPLIED",
+    "reason": "Eligible (<= 1 yr); live LinkedIn Easy Apply submitted & confirmed",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "PayOn",
+    "title": "Software Engineering & IT Interns / Trainees",
+    "location": "Pakistan (Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4493885721",
+    "source": "LinkedIn Alerts",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "reason": "Closed on LinkedIn; no direct email",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "BGBx",
+    "title": "Power Platforms Junior Engineer",
+    "location": "Pakistan (Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4481221788",
+    "source": "LinkedIn Alerts",
+    "status": "DISQUALIFIED",
+    "reason": "Live JD requires 2-3 years experience (> 1 yr limit)",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "Systems Limited",
+    "title": "Flutter Developer",
+    "location": "Punjab, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4490315962",
+    "source": "LinkedIn Alerts",
+    "status": "DISQUALIFIED",
+    "reason": "Live JD requires 4-5 years experience (> 1 yr limit)",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "Rendream",
+    "title": "AI Engineer / Computer Vision Engineer (ONNX)",
+    "location": "Lahore, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4495305467",
+    "source": "LinkedIn Alerts",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "reason": "Closed on LinkedIn & requires 5+ years experience",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "ADEPTS",
+    "title": "Full Stack Developer",
+    "location": "Pakistan (Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4495832074",
+    "source": "LinkedIn Alerts",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "reason": "Closed on LinkedIn & requires 2-5 years experience",
+    "scanned_at": "2026-12-01T04:56:42.929526"
+  },
+  {
+    "company": "Xorora",
+    "title": "Frontend & Shopify Developer (IT Operations)",
+    "location": "Lahore, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4493885634",
+    "source": "LinkedIn Alerts",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "reason": "Removed/unavailable on LinkedIn",
+    "scanned_at": "2026-12-01T04:56:42.929526"
   }
 ]
