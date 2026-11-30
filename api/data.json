@@ -1,70 +1,69 @@
 {
   "metrics": {
-    "total_scanned": 423,
+    "total_scanned": 431,
     "total_qualified": 46,
-    "total_disqualified": 377,
-    "total_applications": 74,
-    "total_applied": 8,
-    "total_closed": 13,
-    "total_action_needed": 3,
-    "total_email_applied": 5,
-    "total_easy_apply": 4,
+    "total_disqualified": 385,
+    "total_applications": 81,
+    "total_applied": 11,
+    "total_closed": 18,
+    "total_action_needed": 2,
+    "total_email_applied": 6,
+    "total_easy_apply": 6,
     "total_test_records": 51,
-    "total_verified": 20,
+    "total_verified": 28,
     "total_errors": 0,
-    "application_rate": 1.9,
+    "application_rate": 2.6,
     "by_status": {
-      "APPLIED": 6,
-      "NO_LONGER_ACCEPTING_APPLICATIONS": 12,
-      "APPLIED_VIA_DIRECT_EMAIL": 3,
+      "APPLIED": 8,
+      "NO_LONGER_ACCEPTING_APPLICATIONS": 17,
+      "APPLIED_VIA_DIRECT_EMAIL": 4,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
       "DISQUALIFIED_DURING_AUDIT": 6,
       "TEST_DUPLICATE_PRUNED": 3,
-      "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 2,
-      "READY_FOR_FINAL_SUBMISSION": 1
+      "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 2
     },
     "by_domain": {
       "rust_blockchain": 1,
       "mobile": 2,
       "fullstack": 2,
-      "full_stack": 15,
+      "full_stack": 20,
       "game_dev": 1,
-      "ai_ml": 2
+      "ai_ml": 4
     },
     "disqualification_reasons": {
-      "Requires > 1 yr exp": 18,
-      "Out of scope": 205,
+      "Requires > 1 yr exp": 22,
+      "Out of scope": 209,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
     },
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 423
+        "count": 431
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 377
+        "count": 385
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 13
+        "count": 18
       },
       {
         "stage": "Action Needed (Captcha Gate)",
-        "count": 3
+        "count": 2
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 8
+        "count": 11
       }
     ],
     "chart_channels": {
-      "LinkedIn Easy Apply": 4,
-      "Direct Recruiter Email": 5,
-      "Company ATS Portal": 3,
-      "Closed / Inactive Audits": 13
+      "LinkedIn Easy Apply": 6,
+      "Direct Recruiter Email": 6,
+      "Company ATS Portal": 2,
+      "Closed / Inactive Audits": 18
     }
   },
   "applications": [
@@ -2175,16 +2174,16 @@
         "Speak English": "Yes",
         "International clients": "No"
       },
-      "status": "READY_FOR_FINAL_SUBMISSION",
+      "status": "APPLIED",
       "is_closed": false,
       "is_test": false,
-      "confirmation_id": "INDEED-SMARTAPPLY-ac1b540e4c5a98e6",
-      "verification_status": "READY_FOR_ONE_CLICK_SUBMISSION",
-      "verification_details": "100% Populated Indeed SmartApply Review Module with Areeb_Azhar_Full_Stack_Web_CV.pdf. Final submit gated by reCAPTCHA in active browser tab.",
+      "confirmation_id": "GMAIL-MSG-1a21b2364efe0e7a",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Auto-upgraded from READY_FOR_FINAL_SUBMISSION via verified Indeed Apply confirmation email (Gmail Message ID: 1a21b2364efe0e7a, Fri 27 Nov 2026 03:53:53 UTC: 'Your application has been submitted. Good luck!').",
       "pre_submit_snapshot": "/proofs/job_073/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_073/post_submit.png",
       "applied_at": "2026-11-27T08:51:39.431536",
-      "updated_at": "2026-11-27T08:51:39.431536",
+      "updated_at": "2026-12-01T04:56:42.929526",
       "created_at": "2026-11-27T08:51:39.431536"
     },
     {
@@ -2437,6 +2436,237 @@
       "applied_at": "2026-11-27T08:51:39.431536",
       "updated_at": "2026-11-27T08:51:39.431536",
       "created_at": "2026-11-27T08:51:39.431536"
+    },
+    {
+      "id": "job_077",
+      "source": "Direct Recruiter Email",
+      "title": "Full Stack Developer",
+      "company": "Paramount Elance",
+      "location": "Karachi, Sindh, Pakistan (Hybrid / Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4493874419",
+      "description": "Full Stack Developer at Paramount Elance (1 to 3 years experience, Karachi Hybrid/Remote). LinkedIn Easy Apply marked 'Not currently accepting applications', JD explicitly instructs sending CV, GitHub, and a short note about a proud project to support@paramountelance.com.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Dear Paramount Elance Team,\n\nI am writing to apply for the Full Stack Developer role in Karachi (hybrid/remote). I recently graduated with a BS in Software Engineering from Iqra University, Karachi (September 2026; 88.1st percentile on the National Student Competency Test, 90% in Software Engineering), and I am eager to contribute clean, production-ready full-stack code immediately.\n\n**A Project I Am Proud Of \u2014 CryptoTrader & IqraDegreeChain:**\n- **CryptoTrader**: I designed and built a real-time full-stack market analytics dashboard and trading simulator using **React 19, TypeScript, Vite, Zustand**, and REST/WebSocket data feeds, focusing on low-latency state updates, modular component architecture, and responsive UX.\n- **IqraDegreeChain**: I engineered an end-to-end academic credential verification platform pairing a **Node.js / Express / TypeScript** API gateway with **Hyperledger Fabric**, complete with role-based access control, automated verification endpoints, and clean database modeling.\n\nYou can explore my public repositories and code quality directly on GitHub: https://github.com/AREEB-AZHAR\n\nMy Full Stack Web Development CV is attached for your review. I am based in Karachi, comfortable with hybrid or remote collaboration, and available to start immediately. I would welcome the opportunity to discuss how I can help your team ship.\n\nBest regards,\n\nAreeb Azhar\n+92 301 2343423\nareebazhar3@gmail.com\nKarachi, Pakistan\nhttps://github.com/AREEB-AZHAR\n",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "support@paramountelance.com",
+      "alt_subject": "Application: Full Stack Developer - Areeb Azhar",
+      "confirmation_id": "GMAIL-MSG-1a22ede792921bfd",
+      "verification_status": "DIRECT_EMAIL_DISPATCHED",
+      "verification_details": "Live Recruiter Email Dispatched via Gmail API (Message ID: 1a22ede792921bfd) to support@paramountelance.com with Areeb_Azhar_Full_Stack_Web_CV.pdf attached.",
+      "pre_submit_snapshot": "/proofs/job_077/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_077/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_078",
+      "source": "LinkedIn Easy Apply",
+      "title": "Software Engineer",
+      "company": "Meridian Review Group (British Business Review)",
+      "location": "Remote (Global)",
+      "url": "https://www.linkedin.com/jobs/view/4493404001",
+      "description": "Software Engineer at Meridian Review Group (British Business Review portfolio), Remote. Eligible <= 1 yr (no minimum years required). Submitted live via LinkedIn Easy Apply with Areeb_Azhar_Full_Stack_Web_CV.pdf.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Submitted live via LinkedIn Easy Apply for Software Engineer at Meridian Review Group using Areeb_Azhar_Full_Stack_Web_CV.pdf.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "LINKEDIN-EASYAPPLY-4493404001",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Live LinkedIn Easy Apply Submitted & Confirmed: 'Your application was sent to Meridian Review Group!' / 'Application status: Application submitted \u00b7 now' with Areeb_Azhar_Full_Stack_Web_CV.pdf.",
+      "pre_submit_snapshot": "/proofs/job_078/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_078/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_079",
+      "source": "LinkedIn Alerts",
+      "title": "Software Engineering & IT Interns / Trainees",
+      "company": "PayOn",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4493885721",
+      "description": "Software Engineering & IT Interns / Trainees at PayOn (Pakistan, Remote). Eligible <= 1 yr / Fresh Grad, but live LinkedIn audit confirmed 'No longer accepting applications' with no direct HR email.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Audit verification for Software Engineering & IT Interns / Trainees at PayOn.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "AUDIT-CLOSED-4493885721",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Audited Live Posting: 'No longer accepting applications' badge verified on LinkedIn (no direct HR email in JD).",
+      "pre_submit_snapshot": "/proofs/job_079/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_079/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_080",
+      "source": "LinkedIn Alerts",
+      "title": "AI Engineer (LLM Systems, RAG & AI Agents)",
+      "company": "Techno Channels",
+      "location": "Karachi, Sindh, Pakistan (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4494681946",
+      "description": "AI Engineer (LLM Systems, RAG & AI Agents) at Techno Channels (Karachi). Live audit confirmed 'No longer accepting applications' AND requires 2+ years hands-on AI experience (disqualified; skipped hr@technochannels.com).",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
+      "cover_letter": "Audit verification for AI Engineer at Techno Channels.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "AUDIT-CLOSED-4494681946",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Audited Live Posting: 'No longer accepting applications' verified on LinkedIn; JD requires 2+ years experience (disqualified \u2014 skipped hr@technochannels.com).",
+      "pre_submit_snapshot": "/proofs/job_080/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_080/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_081",
+      "source": "LinkedIn Alerts",
+      "title": "AI Engineer / Computer Vision Engineer (ONNX) (RF-DETR/RT-DETR)",
+      "company": "Rendream",
+      "location": "Lahore, Punjab, Pakistan (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4495305467",
+      "description": "AI Engineer / Computer Vision Engineer (ONNX) at Rendream (Lahore). Live audit confirmed 'No longer accepting applications' and 5+ years experience requirement (disqualified).",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
+      "cover_letter": "Audit verification for AI Engineer / Computer Vision Engineer (ONNX) at Rendream.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "AUDIT-CLOSED-4495305467",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Audited Live Posting: 'No longer accepting applications' verified on LinkedIn; JD requires 5+ years experience (disqualified).",
+      "pre_submit_snapshot": "/proofs/job_081/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_081/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_082",
+      "source": "LinkedIn Alerts",
+      "title": "Full Stack Developer",
+      "company": "ADEPTS",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4495832074",
+      "description": "Full Stack Developer at ADEPTS (Pakistan Remote). Live audit confirmed 'Not currently accepting applications' and 2-5 years experience requirement (disqualified; skipped hr@taxadepts.com).",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Audit verification for Full Stack Developer at ADEPTS.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "AUDIT-CLOSED-4495832074",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Audited Live Posting: 'Not currently accepting applications' verified on LinkedIn; JD requires 2-5 years experience (disqualified \u2014 skipped hr@taxadepts.com).",
+      "pre_submit_snapshot": "/proofs/job_082/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_082/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "id": "job_083",
+      "source": "LinkedIn Alerts",
+      "title": "Frontend & Shopify Developer (IT Operations)",
+      "company": "Xorora",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4493885634",
+      "description": "Frontend & Shopify Developer (IT Operations) at Xorora (Lahore). Live audit confirmed posting was removed from LinkedIn ('Unable to load the page \u2014 Job id provided may not be valid or the job posting has been removed').",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Audit verification for Frontend & Shopify Developer at Xorora.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "AUDIT-CLOSED-4493885634",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Audited Live Posting: Posting removed/unavailable on LinkedIn.",
+      "pre_submit_snapshot": "/proofs/job_083/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_083/post_submit.png",
+      "applied_at": "2026-12-01T04:56:42.929526",
+      "updated_at": "2026-12-01T04:56:42.929526",
+      "created_at": "2026-12-01T04:56:42.929526"
     }
   ],
   "scanned": [
@@ -9595,6 +9825,86 @@
       "domain": "full_stack",
       "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
       "scanned_at": "2026-11-18T09:00:24.815897"
+    },
+    {
+      "company": "Paramount Elance",
+      "title": "Full Stack Developer",
+      "location": "Karachi, Pakistan (Hybrid/Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4493874419",
+      "source": "LinkedIn Alerts",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "reason": "Eligible (1-3 yrs); direct email sent to support@paramountelance.com (1a22ede792921bfd)",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "Meridian Review Group (British Business Review)",
+      "title": "Software Engineer",
+      "location": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/4493404001",
+      "source": "LinkedIn Alerts",
+      "status": "APPLIED",
+      "reason": "Eligible (<= 1 yr); live LinkedIn Easy Apply submitted & confirmed",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "PayOn",
+      "title": "Software Engineering & IT Interns / Trainees",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4493885721",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "reason": "Closed on LinkedIn; no direct email",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "BGBx",
+      "title": "Power Platforms Junior Engineer",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4481221788",
+      "source": "LinkedIn Alerts",
+      "status": "DISQUALIFIED",
+      "reason": "Live JD requires 2-3 years experience (> 1 yr limit)",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "Systems Limited",
+      "title": "Flutter Developer",
+      "location": "Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4490315962",
+      "source": "LinkedIn Alerts",
+      "status": "DISQUALIFIED",
+      "reason": "Live JD requires 4-5 years experience (> 1 yr limit)",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "Rendream",
+      "title": "AI Engineer / Computer Vision Engineer (ONNX)",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4495305467",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "reason": "Closed on LinkedIn & requires 5+ years experience",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "ADEPTS",
+      "title": "Full Stack Developer",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4495832074",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "reason": "Closed on LinkedIn & requires 2-5 years experience",
+      "scanned_at": "2026-12-01T04:56:42.929526"
+    },
+    {
+      "company": "Xorora",
+      "title": "Frontend & Shopify Developer (IT Operations)",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4493885634",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "reason": "Removed/unavailable on LinkedIn",
+      "scanned_at": "2026-12-01T04:56:42.929526"
     }
   ],
   "candidate": {
