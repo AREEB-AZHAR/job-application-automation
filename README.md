@@ -13,7 +13,23 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Pipeline Run (December 1, 2026) & Audit Highlights
+### 🌟 Latest Pipeline Run (December 7, 2026) & Audit Highlights
+- **🚨 Action Required — Assessment & Application Status (Inbox Audit)**:
+  - **GSK Digital Assessment — 6-Day Reminder** (`Workday GSK`, Gmail Message ID `1a240f1ffd5312e1`, sent Fri Dec 4, 2026): *"It's been 6 Days! Don't forget to take the GSK digital assessment."* Requires direct candidate completion in Workday.
+  - **HBL Talent Acquisition Confirmation** (`1a240004a76c47f3`, Fri Dec 4, 2026): Confirmed receipt of HBL Tech application (Candidate ID `17201988`).
+  - **0 new return offers / interview invites** in the last 14 days (most recent offer on record: *CodeAlpha Internship Offer Letter*, Oct 31, 2026) and **0 new Mail Delivery Subsystem bounces** in the last 7 days.
+- **Rolling 7-Day Alert Scan & Live Multi-Channel Execution (December 7, 2026)**:
+  - Scanned 68 LinkedIn job alert postings received in the last 7 days (`newer_than:7d`), expanding the scanned registry to **499 opportunities**. Inspected 17 shortlisted engineering roles live in the browser.
+  - **Channel 1 — Direct Recruiter Email Dispatched to SubscriptionFlow (`job_084`)**: Inspected *RUST Backend Developer* (`1+ yr` Actix/Rocket, Bachelor's Degree — [Job ID: 4495799636](https://www.linkedin.com/jobs/view/4495799636/)). LinkedIn Easy Apply was closed, so dispatched a tailored Rust backend cover letter + `Areeb_Azhar_Rust_Blockchain_CV.pdf` directly to `arooj.shahid@techloyce.com` via Gmail CLI (Verified Sent Message ID: `1a24cdb9e1340a1e`, `data/proofs/job_084/`).
+  - **Channel 2 — 2 Live External Applications Prepared (`READY_FOR_FINAL_SUBMISSION`)**:
+    - **Careem — Software Engineer I - Backend | NextGen Engineering (`job_085`)**: Fresh graduates encouraged ([Job ID: 4455407005](https://www.linkedin.com/jobs/view/4455407005/) → [Greenhouse ATS](https://job-boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002)). Pre-filled contact details; gated by file-upload permission on `job-boards.greenhouse.io`, Careem-specific survey/salary fields, and invisible reCAPTCHA (`data/proofs/job_085/`).
+    - **WTechX AI & Robotics — Robotics and AI Engineer (`job_086`)**: Karachi East District internship (`<= 1 yr`, [Job ID: 4498890390](https://www.linkedin.com/jobs/view/4498890390/)). LinkedIn closed, external Google Form ([forms.gle/efw4vJi5MFy7heGg9](https://forms.gle/efw4vJi5MFy7heGg9)) requires Google Sign-In (`accounts.google.com` auth gate, `data/proofs/job_086/`).
+  - **8 New Verified Closed Posting Audits & 6 Live Disqualifications**:
+    - Captured real browser screenshots & composite closed proofs for **HAK3 SOFTWARES** (`job_087`), **Manafa Technologies** (`job_088`), **DBS Solutions — Claude Developer** (`job_089`, `2–4 yrs`), **Opperate** (`job_090`), **easypaisa digital bank** (`job_091`), **CureMD** (`job_092`), **Elite IT Team** (`job_093`), and **DBS Solutions — AL / Forward Deployed Engineer** (`job_094`, `5 yrs` — skipped `hr@dbssolutions.net`).
+    - Strictly disqualified **Wahda** (`job_095`, `3+ yrs`), **Rightangled** (`job_096`, `3+ yrs`), **Game District** (`job_097`, `2–5 yrs`), **NextGENi** (`job_098`, `4+ yrs` — skipped `talent@nextgeni.com`), **Taraki** (`job_099`, `5+ yrs`), and **Mammoth-AI** (`job_100`, `3+ yrs`).
+- **Updated Live Dashboard Metrics**: **13 Genuine Applications Submitted** (`8 APPLIED` + `5 APPLIED_VIA_DIRECT_EMAIL`), **4 Action Needed / Portals** (`Mindstorm Studios`, `Soliton Technologies`, `Careem`, `WTechX AI & Robotics`), **25 Closed / Moved On Audits**, **499 Opportunities Analyzed**.
+
+### 🌟 Previous Pipeline Run (December 1, 2026) & Audit Highlights
 - **🚨 Urgent Assessment Action Identified (Inbox Audit)**:
   - **GSK Digital Assessment — Engineering Graduate Programme, Pakistan, 2027** (`Workday GSK`, Gmail Message ID `1a21dd6643b849f1`, sent Fri Nov 27, 2026): SHL Digital Assessment invite received with a **7-day deadline (due Friday, December 4, 2026)**.
   - **0 new return offers / job offers** in the last 14 days (most recent offer on record: *CodeAlpha Internship Offer Letter*, Oct 31, 2026). No new Mail Delivery Subsystem bounces since Nov 25 (`career@crovateoffshore.com`).
