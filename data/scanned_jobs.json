@@ -7846,5 +7846,131 @@
     "url": "https://www.linkedin.com/jobs/view/4496325867/",
     "scanned_at": "2026-12-07T00:43:32.745771",
     "alert_date": "Tue, 1 Dec 2026 05:15:37 +0000 (GMT)"
+  },
+  {
+    "source": "Direct Recruiter Email",
+    "title": "Software Engineer",
+    "company": "Rhino Consulting Engineers",
+    "location": "Pakistan (Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4498910862",
+    "status": "APPLIED_VIA_DIRECT_EMAIL",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "Direct Recruiter Email",
+    "title": "AI Automation Engineer",
+    "company": "DBS Solutions",
+    "location": "Lahore, Punjab, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4496431719",
+    "status": "APPLIED_VIA_DIRECT_EMAIL",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn -> Workable ATS",
+    "title": "Automation Engineer",
+    "company": "Huzzle.com",
+    "location": "Pakistan (Fully Remote)",
+    "url": "https://apply.workable.com/huzzle/j/05C75938CC/apply/",
+    "status": "READY_FOR_FINAL_SUBMISSION",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn -> Canonical Greenhouse ATS",
+    "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+    "company": "Canonical",
+    "location": "Karachi, Sindh, Pakistan (Globally Remote)",
+    "url": "https://canonical.com/careers/7432750",
+    "status": "READY_FOR_FINAL_SUBMISSION",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Alerts",
+    "title": "Full-Stack Web Developer — Python/Django + GoLang",
+    "company": "Logics Drive",
+    "location": "Lahore, Punjab, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4496172518",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Product Engineer",
+    "company": "TEN-XER",
+    "location": "Lahore, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4497761955",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Technical Web Growth Engineer",
+    "company": "Bykea",
+    "location": "Karachi, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4497552263",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "AI Forward Engineer",
+    "company": "I.T. For Less",
+    "location": "Pakistan (Remote)",
+    "url": "https://www.linkedin.com/jobs/view/4497788017",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Full Stack Developer",
+    "company": "Eritheia Labs",
+    "location": "Lahore, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4498086412",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Generative AI Engineer",
+    "company": "Systems Limited",
+    "location": "Karachi, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4497677002",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Full Stack Engineer - React Js + NextJs",
+    "company": "Systems Limited",
+    "location": "Punjab, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4498512759",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "AI/ML Engineer",
+    "company": "KeyDelta",
+    "location": "Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4496633518",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Automation & Internal Tools Developer",
+    "company": "Activate Talent",
+    "location": "Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4498179066",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
+  },
+  {
+    "source": "LinkedIn Live Audit",
+    "title": "Mid-Level Python Engineer – AI/LLM & Automation",
+    "company": "Hybrid Mediaworks",
+    "location": "Islamabad, Pakistan",
+    "url": "https://www.linkedin.com/jobs/view/4497795271",
+    "status": "DISQUALIFIED_DURING_AUDIT",
+    "scanned_at": "2026-12-07T15:05:54.876656"
   }
 ]

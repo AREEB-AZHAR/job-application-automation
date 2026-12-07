@@ -13,7 +13,25 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Pipeline Run (December 7, 2026) & Audit Highlights
+### 🌟 Latest Pipeline Run (December 7, 2026 — Afternoon Dispatch) & Audit Highlights
+- **🚨 Action Required — Assessment & Application Status (Inbox Audit)**:
+  - **GSK Digital Assessment — 6-Day Reminder** (`Workday GSK`, Gmail Message ID `1a240f1ffd5312e1`, sent Fri Dec 4, 2026): *"It's been 6 Days! Don't forget to take the GSK digital assessment."* Requires direct candidate completion in Workday.
+  - **HBL Talent Acquisition Confirmation** (`1a240004a76c47f3`, Fri Dec 4, 2026): Confirmed receipt of *Tech Trainee - AI (31589)* application (Candidate ID `17201988`).
+  - **0 new return offers / interview invites** in the last 14 days (most recent offer on record: *CodeAlpha Internship Offer Letter*, Oct 31, 2026) and **0 new Mail Delivery Subsystem bounces** in the last 7 days.
+- **Rolling 7-Day Alert Scan & Live Multi-Channel Execution (December 7, 2026 — Afternoon)**:
+  - Re-scanned rolling 7-day LinkedIn & Glassdoor alerts + live LinkedIn entry-level Pakistan search, expanding the scanned registry to **513 opportunities** (119 tracked records). Audited 21 new un-applied engineering roles live in Chrome.
+  - **Channel 1 — 2 Live Direct Recruiter Emails Dispatched**:
+    - **Rhino Consulting Engineers — Software Engineer (`job_101`)**: Remote Pakistan role (`<= 1 yr` eligible, BS CS/SE, JS/Node.js/Git — [Job ID: 4498910862](https://www.linkedin.com/jobs/view/4498910862/)). Dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` to `info@rhinoconsultingengineers.com` via Gmail CLI (**Verified Sent Message ID: `1a24ff346a2f6688`**, `data/proofs/job_101/`).
+    - **DBS Solutions — AI Automation Engineer (`job_102`)**: Lahore full-time role (`<= 1 yr` eligible, BS CS/SE, AI agents, OpenAI APIs, Python/JS, webhooks — [Job ID: 4496431719](https://www.linkedin.com/jobs/view/4496431719/)). Dispatched tailored cover letter + `Areeb Azhar - AI Resume PDF.pdf` to `hr@digitalbilling.pk` via Gmail CLI (**Verified Sent Message ID: `1a24ff59c11c1193`**, `data/proofs/job_102/`).
+  - **Channel 2 — 2 Live External ATS Applications Prepared (`READY_FOR_FINAL_SUBMISSION`)**:
+    - **Huzzle.com — Automation Engineer (`job_103`)**: Fully remote Pakistan (`1 yr` exp — [Workable ATS](https://apply.workable.com/huzzle/j/05C75938CC/apply/)). Populated all contact, cover letter, language, country, and salary fields (zero CAPTCHA); awaiting user resume upload click (`data/proofs/job_103/`).
+    - **Canonical — Linux Software Engineer - Ubuntu for Next-Gen Silicon (`job_104`)**: Globally remote / Karachi, multiple seniority levels ([Canonical ATS](https://canonical.com/careers/7432750)). Verified open; requires candidate's own-words high-school academic rationale (strict no-AI attestation) and reCAPTCHA (`data/proofs/job_104/`).
+  - **2 New Verified Closed/Removed Audits & 15 Live Disqualifications**:
+    - Audited removed 404 postings for **Logics Drive** (`job_105`, `4496172518`, with live browser screenshot + composite proof) and **Funavry Technologies** (`job_106`, `4495486759`).
+    - Strictly disqualified 15 roles requiring `2–5+` years or senior level after live JD inspection (`job_107`–`job_121`: TEN-XER, Swoop Recruitment, Soum, APADCode, Proto, Navigator HR, Bykea, I.T. For Less, Eritheia Labs, Systems Limited GenAI & Full Stack, KeyDelta, Activate Talent, BGBx, Hybrid Mediaworks).
+- **Updated Live Dashboard Metrics**: **15 Genuine Applications Submitted** (`8 APPLIED` + `7 APPLIED_VIA_DIRECT_EMAIL`), **6 Action Needed / Portals** (`Mindstorm Studios`, `Soliton Technologies`, `Careem`, `WTechX AI & Robotics`, `Huzzle.com`, `Canonical`), **27 Closed / Moved On Audits**, **513 Opportunities Analyzed**.
+
+### 🌟 Previous Pipeline Run (December 7, 2026 — Morning) & Audit Highlights
 - **🚨 Action Required — Assessment & Application Status (Inbox Audit)**:
   - **GSK Digital Assessment — 6-Day Reminder** (`Workday GSK`, Gmail Message ID `1a240f1ffd5312e1`, sent Fri Dec 4, 2026): *"It's been 6 Days! Don't forget to take the GSK digital assessment."* Requires direct candidate completion in Workday.
   - **HBL Talent Acquisition Confirmation** (`1a240004a76c47f3`, Fri Dec 4, 2026): Confirmed receipt of HBL Tech application (Candidate ID `17201988`).
