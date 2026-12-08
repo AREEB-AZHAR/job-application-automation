@@ -13,6 +13,9 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
+### 🌟 Latest Update (December 8, 2026)
+- **GSK Marked Closed (`job_122`)**: Logged **GSK — Engineering Graduate Programme, Pakistan, 2027** (Workday digital assessment reminder `1a240f1ffd5312e1`) as `NO_LONGER_ACCEPTING_APPLICATIONS` (`CLOSED_BY_USER`) per candidate instruction and synced `web/data.json` + proofs (**15 Submitted**, **6 Action Needed / Portals**, **28 Closed / Moved On Audits**, **513 Opportunities Analyzed**).
+
 ### 🌟 Latest Pipeline Run (December 7, 2026 — Afternoon Dispatch) & Audit Highlights
 - **🚨 Action Required — Assessment & Application Status (Inbox Audit)**:
   - **GSK Digital Assessment — 6-Day Reminder** (`Workday GSK`, Gmail Message ID `1a240f1ffd5312e1`, sent Fri Dec 4, 2026): *"It's been 6 Days! Don't forget to take the GSK digital assessment."* Requires direct candidate completion in Workday.
