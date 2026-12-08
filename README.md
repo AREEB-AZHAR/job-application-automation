@@ -14,7 +14,12 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
 ### 🌟 Latest Update (December 8, 2026)
-- **GSK Marked Closed (`job_122`)**: Logged **GSK — Engineering Graduate Programme, Pakistan, 2027** (Workday digital assessment reminder `1a240f1ffd5312e1`) as `NO_LONGER_ACCEPTING_APPLICATIONS` (`CLOSED_BY_USER`) per candidate instruction and synced `web/data.json` + proofs (**15 Submitted**, **6 Action Needed / Portals**, **28 Closed / Moved On Audits**, **513 Opportunities Analyzed**).
+- **Live Portal Submissions Verified (`job_103`, `job_059`) & Queue Reconciliation**:
+  - **Huzzle.com — Automation Engineer (`job_103`)**: Upgraded to `APPLIED` (`CONFIRMED_SUBMITTED`) with live Workable confirmation screenshot saved to `data/proofs/job_103/post_submit.png`.
+  - **Mindstorm Studios — Associate SQA (`job_059`)**: Upgraded to `APPLIED` (`CONFIRMED_SUBMITTED`) with live Simplicant confirmation screenshot saved to `data/proofs/job_059/post_submit.png`.
+  - **Canonical (`job_104`)** & **Careem (`job_085`)**: Marked `NOT_INTERESTED_BY_USER` per candidate preference (Careem not on preferred job sites).
+  - **GSK (`job_122`)**: Logged **GSK — Engineering Graduate Programme, Pakistan, 2027** (Workday digital assessment reminder `1a240f1ffd5312e1`) as `NO_LONGER_ACCEPTING_APPLICATIONS` (`CLOSED_BY_USER`).
+  - Synced `web/data.json` + proofs (**17 Genuine Applications Submitted**, **2 Action Needed / Portals** remaining: `Soliton Technologies`, `WTechX AI & Robotics`, **28 Closed Audits**, **513 Opportunities Analyzed**).
 
 ### 🌟 Latest Pipeline Run (December 7, 2026 — Afternoon Dispatch) & Audit Highlights
 - **🚨 Action Required — Assessment & Application Status (Inbox Audit)**:
