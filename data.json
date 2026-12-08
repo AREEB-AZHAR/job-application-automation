@@ -4,25 +4,26 @@
     "total_qualified": 46,
     "total_disqualified": 467,
     "total_applications": 120,
-    "total_applied": 14,
-    "total_closed": 29,
-    "total_action_needed": 6,
+    "total_applied": 16,
+    "total_closed": 31,
+    "total_action_needed": 2,
     "total_email_applied": 9,
-    "total_easy_apply": 6,
+    "total_easy_apply": 8,
     "total_test_records": 51,
-    "total_verified": 53,
+    "total_verified": 55,
     "total_errors": 0,
-    "application_rate": 2.7,
+    "application_rate": 3.1,
     "by_status": {
-      "APPLIED": 8,
+      "APPLIED": 10,
       "NO_LONGER_ACCEPTING_APPLICATIONS": 28,
       "APPLIED_VIA_DIRECT_EMAIL": 7,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
       "DISQUALIFIED_DURING_AUDIT": 27,
       "TEST_DUPLICATE_PRUNED": 3,
-      "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 2,
-      "READY_FOR_FINAL_SUBMISSION": 4
+      "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 1,
+      "NOT_INTERESTED_BY_USER": 2,
+      "READY_FOR_FINAL_SUBMISSION": 1
     },
     "by_domain": {
       "rust_blockchain": 2,
@@ -50,22 +51,22 @@
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 29
+        "count": 31
       },
       {
         "stage": "Action Needed (Captcha Gate)",
-        "count": 6
+        "count": 2
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 14
+        "count": 16
       }
     ],
     "chart_channels": {
-      "LinkedIn Easy Apply": 6,
+      "LinkedIn Easy Apply": 8,
       "Direct Recruiter Email": 9,
-      "Company ATS Portal": 6,
-      "Closed / Inactive Audits": 29
+      "Company ATS Portal": 2,
+      "Closed / Inactive Audits": 31
     }
   },
   "applications": [
@@ -1987,17 +1988,17 @@
         "education": "BS Software Engineering, Iqra University, Karachi",
         "notice_period": "Immediate"
       },
-      "status": "PORTAL_FORM_VERIFIED_CAPTCHA_GATE",
+      "status": "APPLIED",
       "is_closed": false,
       "alt_email": null,
       "alt_subject": null,
-      "applied_at": "2026-11-21T04:28:02.734775",
-      "updated_at": "2026-11-23T01:18:31.878844",
+      "applied_at": "2026-12-08T09:42:40.181121",
+      "updated_at": "2026-12-08T09:42:40.181121",
       "pre_submit_snapshot": "/proofs/job_059/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_059/post_submit.png",
-      "verification_status": "PORTAL_AUDITED_CAPTCHA_GATED",
-      "confirmation_id": "SIMPLICANT-VERIFIED-63054",
-      "verification_details": "100% Live ATS Form Populated & Verified: Simplicant portal ready for submission. Final submit protected by Google reCAPTCHA.",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "confirmation_id": "SIMPLICANT-CONFIRMED-63054",
+      "verification_details": "Live Simplicant ATS application submitted and verified by candidate screenshot (Congratulations! You have successfully applied for this job opening at Mindstorm Studios on mindstormstudios.simplicant.com/jobs/63054-associate-sqa/success).",
       "created_at": "2026-11-21T04:28:02.734775",
       "is_test": false
     },
@@ -2714,14 +2715,14 @@
       "domain": "full_stack",
       "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
       "cover_letter": "Fresh graduate BS Software Engineering application for Careem NextGen Engineering (Backend).",
-      "status": "READY_FOR_FINAL_SUBMISSION",
-      "is_closed": false,
+      "status": "NOT_INTERESTED_BY_USER",
+      "is_closed": true,
       "is_test": false,
       "alt_email": null,
       "alt_subject": null,
       "confirmation_id": "ATS-READY-4455407005",
-      "verification_status": "AWAITING_USER_UPLOAD_AND_CAPTCHA",
-      "verification_details": "Live Greenhouse ATS verified open (https://job-boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002). Contact fields filled; requires user resume upload approval, Careem-specific survey/salary answers, and invisible reCAPTCHA submit.",
+      "verification_status": "SKIPPED_NON_PREFERRED_SITE",
+      "verification_details": "Marked skipped/not interested by candidate on 2026-12-08 (Careem is not on preferred job sites).",
       "screening_answers": {
         "work_authorization_pk": "Yes",
         "require_visa_sponsorship_abroad": "Yes",
@@ -2733,7 +2734,7 @@
       "pre_submit_snapshot": "/proofs/job_085/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_085/post_submit.png",
       "applied_at": "2026-12-07T00:43:32.745771",
-      "updated_at": "2026-12-07T00:43:32.745771",
+      "updated_at": "2026-12-08T09:42:40.181121",
       "created_at": "2026-12-07T00:43:32.745771"
     },
     {
@@ -3316,18 +3317,18 @@
         "education": "BS Software Engineering, Iqra University, Karachi",
         "notice_period": "Immediate"
       },
-      "status": "READY_FOR_FINAL_SUBMISSION",
+      "status": "APPLIED",
       "is_closed": false,
       "is_test": false,
       "alt_email": null,
       "alt_subject": null,
-      "confirmation_id": "WORKABLE-READY-05C75938CC",
-      "verification_status": "AWAITING_USER_RESUME_UPLOAD",
-      "verification_details": "Live Workable ATS verified open and populated (https://apply.workable.com/huzzle/j/05C75938CC/apply/). Zero CAPTCHA; requires user resume upload click due to MCP workspace root boundary.",
+      "confirmation_id": "WORKABLE-CONFIRMED-05C75938CC",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Live Workable ATS application submitted and verified by candidate screenshot (Thank you! confirmation on apply.workable.com/huzzle/j/05C75938CC/).",
       "pre_submit_snapshot": "/proofs/job_103/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_103/post_submit.png",
-      "applied_at": "2026-12-07T15:05:54.876656",
-      "updated_at": "2026-12-07T15:05:54.876656",
+      "applied_at": "2026-12-08T09:42:40.181121",
+      "updated_at": "2026-12-08T09:42:40.181121",
       "created_at": "2026-12-07T15:05:54.876656"
     },
     {
@@ -3349,18 +3350,18 @@
         "education": "BS Software Engineering, Iqra University, Karachi",
         "notice_period": "Immediate"
       },
-      "status": "READY_FOR_FINAL_SUBMISSION",
-      "is_closed": false,
+      "status": "NOT_INTERESTED_BY_USER",
+      "is_closed": true,
       "is_test": false,
       "alt_email": null,
       "alt_subject": null,
       "confirmation_id": "CANONICAL-READY-7432750",
-      "verification_status": "AWAITING_OWN_WORDS_AND_CAPTCHA",
-      "verification_details": "Live Canonical ATS verified open (https://canonical.com/careers/7432750). Requires candidate's own-words high school math/language grades rationale (strict no-AI attestation) and reCAPTCHA.",
+      "verification_status": "NOT_INTERESTED_BY_USER",
+      "verification_details": "Marked as Not Interested by candidate on 2026-12-08.",
       "pre_submit_snapshot": "/proofs/job_104/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_104/post_submit.png",
       "applied_at": "2026-12-07T15:05:54.876656",
-      "updated_at": "2026-12-07T15:05:54.876656",
+      "updated_at": "2026-12-08T09:42:40.181121",
       "created_at": "2026-12-07T15:05:54.876656"
     },
     {
