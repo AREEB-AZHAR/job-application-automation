@@ -3,9 +3,9 @@
     "total_scanned": 513,
     "total_qualified": 46,
     "total_disqualified": 467,
-    "total_applications": 119,
+    "total_applications": 120,
     "total_applied": 14,
-    "total_closed": 28,
+    "total_closed": 29,
     "total_action_needed": 6,
     "total_email_applied": 9,
     "total_easy_apply": 6,
@@ -15,7 +15,7 @@
     "application_rate": 2.7,
     "by_status": {
       "APPLIED": 8,
-      "NO_LONGER_ACCEPTING_APPLICATIONS": 27,
+      "NO_LONGER_ACCEPTING_APPLICATIONS": 28,
       "APPLIED_VIA_DIRECT_EMAIL": 7,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
@@ -28,7 +28,7 @@
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
-      "full_stack": 47,
+      "full_stack": 48,
       "game_dev": 3,
       "ai_ml": 11,
       "flutter": 1
@@ -50,7 +50,7 @@
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 28
+        "count": 29
       },
       {
         "stage": "Action Needed (Captcha Gate)",
@@ -65,7 +65,7 @@
       "LinkedIn Easy Apply": 6,
       "Direct Recruiter Email": 9,
       "Company ATS Portal": 6,
-      "Closed / Inactive Audits": 28
+      "Closed / Inactive Audits": 29
     }
   },
   "applications": [
@@ -3923,6 +3923,39 @@
       "created_at": "2026-12-07T15:05:54.876656",
       "pre_submit_snapshot": "/proofs/job_121/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_121/post_submit.png"
+    },
+    {
+      "id": "job_122",
+      "source": "Workday GSK (Inbox Audit)",
+      "title": "Engineering Graduate Programme, Pakistan, 2027",
+      "company": "GSK",
+      "location": "Pakistan",
+      "url": "https://wd5.myworkday.com/gsk/d/inst/1$5254/5254$2967506.htmld",
+      "description": "GSK Engineering Graduate Programme, Pakistan, 2027. Workday sent digital assessment invite (1a21dd6643b849f1) and 6-day reminder (1a240f1ffd5312e1, Dec 4, 2026). Marked closed by candidate on 2026-12-08.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Closed by candidate.",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CLOSED-GSK-1a240f1ffd5312e1",
+      "verification_status": "CLOSED_BY_USER",
+      "verification_details": "Marked as closed by candidate on 2026-12-08 (Workday GSK digital assessment reminder 1a240f1ffd5312e1 closed).",
+      "pre_submit_snapshot": "/proofs/job_122/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_122/post_submit.png",
+      "applied_at": "2026-12-08T09:25:54.419381",
+      "updated_at": "2026-12-08T09:25:54.419381",
+      "created_at": "2026-12-08T09:25:54.419381"
     }
   ],
   "scanned": [
