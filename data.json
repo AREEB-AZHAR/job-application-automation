@@ -1,22 +1,22 @@
 {
   "metrics": {
-    "total_scanned": 527,
-    "total_qualified": 49,
-    "total_disqualified": 478,
-    "total_applications": 124,
-    "total_applied": 19,
+    "total_scanned": 534,
+    "total_qualified": 51,
+    "total_disqualified": 483,
+    "total_applications": 126,
+    "total_applied": 21,
     "total_closed": 32,
     "total_action_needed": 2,
     "total_email_applied": 12,
-    "total_easy_apply": 8,
+    "total_easy_apply": 10,
     "total_test_records": 51,
-    "total_verified": 59,
+    "total_verified": 61,
     "total_errors": 0,
-    "application_rate": 3.6,
+    "application_rate": 3.9,
     "by_status": {
+      "APPLIED": 12,
       "NO_LONGER_ACCEPTING_APPLICATIONS": 29,
       "APPLIED_VIA_DIRECT_EMAIL": 10,
-      "APPLIED": 10,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
       "DISQUALIFIED_DURING_AUDIT": 27,
@@ -26,28 +26,28 @@
       "READY_FOR_FINAL_SUBMISSION": 1
     },
     "by_domain": {
-      "full_stack": 51,
+      "flutter": 2,
+      "full_stack": 52,
       "game_dev": 4,
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
-      "ai_ml": 11,
-      "flutter": 1
+      "ai_ml": 11
     },
     "disqualification_reasons": {
-      "Requires > 1 yr exp": 32,
-      "Out of scope": 292,
+      "Requires > 1 yr exp": 35,
+      "Out of scope": 294,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
     },
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 527
+        "count": 534
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 478
+        "count": 483
       },
       {
         "stage": "Closed / Moved On by Hirer",
@@ -59,17 +59,76 @@
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 19
+        "count": 21
       }
     ],
     "chart_channels": {
-      "LinkedIn Easy Apply": 8,
+      "LinkedIn Easy Apply": 10,
       "Direct Recruiter Email": 12,
       "Company ATS Portal": 2,
       "Closed / Inactive Audits": 32
     }
   },
   "applications": [
+    {
+      "id": "job_128",
+      "source": "LinkedIn Easy Apply",
+      "title": "Hiring Flutter, IOS & Android Native Mobile App Developers | Karachi, Pakistan",
+      "company": "Transport Systems",
+      "location": "Karachi, Sindh, Pakistan (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501335516/",
+      "domain": "flutter",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Flutter Developer Resume PDF.pdf",
+      "cover_letter": "Autonomous live LinkedIn Easy Apply submission for Flutter / Mobile App Developer at Transport Systems (Karachi) via in-app browser.",
+      "screening_answers": {
+        "socket_io_years": "0",
+        "flutter_years": "1",
+        "native_ios_years": "0",
+        "realtime_gps_experience": "No",
+        "expected_salary_pkr": "75000"
+      },
+      "status": "APPLIED",
+      "is_closed": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "LINKEDIN-SUBMITTED-NOW-4501335516",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "100% Live In-App Browser Easy Apply Verified: Review modal captured -> Submitted -> Confirmation verified: 'Application status: Application submitted \u00b7 now'.",
+      "pre_submit_snapshot": "/proofs/job_128/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_128/post_submit.png",
+      "applied_at": "2026-12-13T06:48:25.000Z",
+      "updated_at": "2026-12-13T06:48:25.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_127",
+      "source": "LinkedIn Easy Apply",
+      "title": "Analyst Software Engineer",
+      "company": "ibex",
+      "location": "Karachi, Sindh, Pakistan (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4497957286/",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Autonomous live LinkedIn Easy Apply submission for Analyst Software Engineer at ibex (Karachi, 1-3 yrs C#/.NET, React, TypeScript) via in-app browser.",
+      "screening_answers": {
+        "location": "Karachi, Sindh, Pakistan",
+        "phone": "03012343423",
+        "text_consent": "Yes",
+        "education": "Iqra University (Official)"
+      },
+      "status": "APPLIED",
+      "is_closed": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "LINKEDIN-SUBMITTED-NOW-4497957286",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "100% Live In-App Browser Easy Apply Verified: Review modal captured -> Submitted -> Confirmation verified: 'Your application was sent to ibex!' ('Application submitted \u00b7 now').",
+      "pre_submit_snapshot": "/proofs/job_127/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_127/post_submit.png",
+      "applied_at": "2026-12-13T06:48:25.000Z",
+      "updated_at": "2026-12-13T06:48:25.000Z",
+      "is_test": false
+    },
     {
       "id": "job_126",
       "source": "LinkedIn Alerts",
@@ -4068,6 +4127,125 @@
     }
   ],
   "scanned": [
+    {
+      "id": "scan_0444",
+      "source": "LinkedIn Alerts",
+      "title": "Mobile Engineer - React Native (100% Remote)",
+      "company": "Tether.io",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4480301195/",
+      "description": "Mobile Engineer - React Native (100% Remote) at Tether.io (Pakistan (Remote))",
+      "is_match": false,
+      "reason": "External ATS (tether.recruitee.com); requires significant React Native / Redux-Saga production experience",
+      "domain": "flutter",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0443",
+      "source": "LinkedIn Alerts",
+      "title": "Computational Designer (Remote, Full-Time) [AS354] (PK)",
+      "company": "Smart Working",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4500808274/",
+      "description": "Computational Designer (Remote, Full-Time) [AS354] (PK) at Smart Working (Lahore, Punjab, Pakistan)",
+      "is_match": false,
+      "reason": "Disqualified: Requires 3+ years C#, AEC/Rhino/Grasshopper",
+      "domain": "full_stack",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0442",
+      "source": "LinkedIn Alerts",
+      "title": "Self verifier",
+      "company": "Velocity Pvt. Ltd.",
+      "location": "Islamabad, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4498769950/",
+      "description": "Self verifier at Velocity Pvt. Ltd. (Islamabad, Pakistan)",
+      "is_match": false,
+      "reason": "Closed & Non-engineering outbound calling role",
+      "domain": "full_stack",
+      "cv_path": null,
+      "is_closed": true,
+      "closed_reason": "Not currently accepting applications",
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0441",
+      "source": "LinkedIn Alerts",
+      "title": "Senior SAP B1 Technical Consultant",
+      "company": "DWP Group",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4498406841/",
+      "description": "Senior SAP B1 Technical Consultant at DWP Group (Lahore, Punjab, Pakistan)",
+      "is_match": false,
+      "reason": "Disqualified: Senior title requiring 3-5+ years SAP B1 experience",
+      "domain": "full_stack",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0440",
+      "source": "LinkedIn Alerts",
+      "title": "Junior Developer - Power Platform",
+      "company": "Systems Limited",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4498170004/",
+      "description": "Junior Developer - Power Platform at Systems Limited (Lahore, Punjab, Pakistan)",
+      "is_match": false,
+      "reason": "Disqualified: Live JD requires 2-4 years Microsoft Power Platform experience",
+      "domain": "full_stack",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0439",
+      "source": "LinkedIn Easy Apply",
+      "title": "Hiring Flutter, IOS & Android Native Mobile App Developers | Karachi, Pakistan",
+      "company": "Transport Systems",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4501335516/",
+      "description": "Hiring Flutter, IOS & Android Native Mobile App Developers | Karachi, Pakistan at Transport Systems (Karachi, Sindh, Pakistan)",
+      "is_match": true,
+      "reason": "Matched (1+ yr Flutter): Live LinkedIn Easy Apply submitted via in-app browser (job_128)",
+      "domain": "flutter",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
+    {
+      "id": "scan_0438",
+      "source": "LinkedIn Easy Apply",
+      "title": "Analyst Software Engineer",
+      "company": "ibex",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4497957286/",
+      "description": "Analyst Software Engineer at ibex (Karachi, Sindh, Pakistan)",
+      "is_match": true,
+      "reason": "Matched (1-3 yrs): Live LinkedIn Easy Apply submitted via in-app browser (job_127)",
+      "domain": "full_stack",
+      "cv_path": null,
+      "is_closed": false,
+      "closed_reason": null,
+      "alt_email": null,
+      "scanned_at": "2026-12-13T06:48:25.000Z"
+    },
     {
       "id": "scan_0437",
       "source": "Glassdoor Alerts",
