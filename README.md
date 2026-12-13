@@ -13,7 +13,25 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Update (December 8, 2026)
+### 🌟 Latest Pipeline Run (December 13, 2026) & Audit Highlights
+- **🚨 URGENT Inbox Audit — Assessment Shortlist & Application Outcomes**:
+  - **HBL Back Office Online Assessment Shortlist** (`info@c-factor.live`, Gmail Message ID `1a25ff7ea8f1c419`, Thu Dec 10, 2026): Shortlisted for HBL's interactive gamified assessment (**Candidate ID: `17201988`**, URL: `https://hbl.thetalent.games/bo/index.html`, **3-calendar-day deadline expires today, Dec 13, 2026**). The Talent Games Support (`1a265108e665ba15`, Fri Dec 11) confirmed the lockout issue was resolved and advised continuing in Chrome Incognito mode.
+  - **Mindstorm Studios — Associate SQA (`job_059`)**: Rejection email received from Zunaira Tauqeer (`1a25527703482a70`, Tue Dec 8, 2026); reconciled in `applications.json`.
+  - **GSK — Engineering Graduate Programme, Pakistan, 2027 (`job_122`)**: Withdrawn notice received (`1a25a2f33aaafe5d`, Wed Dec 9, 2026) due to missed assessment timeframe.
+  - **Huzzle.com (`job_103`)**: Follow-up onboarding email *"Complete your application, Areeb"* (`1a253eb1a74da7be`, Tue Dec 8, 2026).
+  - **0 new return offers / job offers** in the last 14 days (latest offer on record: *CodeAlpha*, Oct 31, 2026), **0 new permanent Mail Delivery Subsystem bounces**, and **0 new Indeed Apply confirmations** in the last 7 days.
+- **Rolling 7-Day Alert Scan & Live Multi-Channel Execution (December 13, 2026)**:
+  - Scanned 64 LinkedIn alert jobs, 83 Glassdoor alert listings, and 1 Indeed match email received in the last 7 days (`newer_than:7d`), expanding the scanned registry to **527 opportunities** (124 tracked records).
+  - **Channel 1 — 3 Live Direct Recruiter Emails Dispatched (Verified Gmail Message IDs)**:
+    - **MRP Elite Pvt Ltd — Graduate Trainee Officer (GTO) – Development & Integration (`job_123`)**: Verified live Indeed JD ([jk=1cf0aa00f963d8c9](https://pk.indeed.com/viewjob?jk=1cf0aa00f963d8c9), Karachi Shahra-E-Faisal, *"Fresh graduate or up to 6 months experience"*). Dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` to `info@mrpelite.com` (**Verified Sent Message ID: `1a26def6c4722a08`**, `data/proofs/job_123/`).
+    - **DevOps Studio PVT LTD — Unity 3D Developer (`job_124`)**: Verified live LinkedIn JD ([4497443283](https://www.linkedin.com/jobs/view/4497443283/), Lahore On-site, *"1–2 years and 3–5 years... Send your CV to hr@thedevopsstudio.com"*). Dispatched tailored Game Dev cover letter + `Areeb Azhar - Game Developer.pdf` to `hr@thedevopsstudio.com` (**Verified Sent Message ID: `1a26df0cd50a8c98`**, `data/proofs/job_124/`).
+    - **Evoke Systems — Web Developer Internship Program (SIP) (`job_125`)**: Verified Glassdoor alert (`1a253e9bff6364d4`, Lahore Hybrid/Remote/On-site Internship Program). Dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` to `official@evokesystem.com` (**Verified Sent Message ID: `1a26df15583bb18a`**, `data/proofs/job_125/`).
+  - **Closed Posting Audit & Strict Experience Disqualifications**:
+    - Audited closed LinkedIn posting for **Square63 — .NET/Angular Full Stack Developer** (`job_126`, `4498401591`, `NO_LONGER_ACCEPTING_APPLICATIONS`, `data/proofs/job_126/`).
+    - Strictly disqualified 10 roles requiring `2+–5+` years of experience after live JD inspection (**Systems Limited Agentic AI `5+ yrs`**, **Recruit AI / MCB MERN `5+ yrs`**, **HugoBank React Native `2–5+ yrs`**, **Acrobit AI/ML `2–3 yrs` [Closed]**, **Allomate Back End `4+ yrs` [Closed]**, **CodeX Squared `4–5 yrs` [Closed]**, **SSA Soft iOS `5 yrs` [Closed]**, **Zyte Edge `5+ yrs` [Closed]**, **Staffviz Systems Junior Full Stack `2–3 yrs`**, **AHF Technologies Full-Stack `2+ yrs`**), and skipped duplicate closed posting **SubscriptionFlow (`4497952525`)** matching `job_084`.
+- **Updated Live Dashboard Metrics**: **20 Genuine Applications Submitted**, **2 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`), **29 Closed Audits**, **527 Opportunities Analyzed**.
+
+### 🌟 Previous Update (December 8, 2026)
 - **Live Portal Submissions Verified (`job_103`, `job_059`) & Queue Reconciliation**:
   - **Huzzle.com — Automation Engineer (`job_103`)**: Upgraded to `APPLIED` (`CONFIRMED_SUBMITTED`) with live Workable confirmation screenshot saved to `data/proofs/job_103/post_submit.png`.
   - **Mindstorm Studios — Associate SQA (`job_059`)**: Upgraded to `APPLIED` (`CONFIRMED_SUBMITTED`) with live Simplicant confirmation screenshot saved to `data/proofs/job_059/post_submit.png`.
