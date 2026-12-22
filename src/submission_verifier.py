@@ -11,16 +11,31 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 PROOFS_DIR = os.path.join(DATA_DIR, "proofs")
 
 def get_font(size: int = 14, bold: bool = False, mono: bool = False) -> ImageFont.ImageFont:
-    try:
-        if mono:
-            font_path = "C:\\Windows\\Fonts\\consola.ttf"
-        elif bold:
-            font_path = "C:\\Windows\\Fonts\\segoeuib.ttf"
-        else:
-            font_path = "C:\\Windows\\Fonts\\segoeui.ttf"
-        return ImageFont.truetype(font_path, size)
-    except Exception:
-        return ImageFont.load_default()
+    if mono:
+        candidates = [
+            "C:\\Windows\\Fonts\\consola.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
+        ]
+    elif bold:
+        candidates = [
+            "C:\\Windows\\Fonts\\segoeuib.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+        ]
+    else:
+        candidates = [
+            "C:\\Windows\\Fonts\\segoeui.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        ]
+    for font_path in candidates:
+        if os.path.exists(font_path):
+            try:
+                return ImageFont.truetype(font_path, size)
+            except Exception:
+                continue
+    return ImageFont.load_default()
 
 def ensure_proof_dir(job_id: str) -> str:
     path = os.path.join(PROOFS_DIR, job_id)
@@ -510,20 +525,24 @@ def create_gmail_draft_for_job(
     with open(body_file, "w", encoding="utf-8") as f:
         f.write(cover_letter)
 
+    base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    resolved_cv = cv_path if (not cv_path or os.path.isabs(cv_path)) else os.path.join(base_dir, cv_path)
+    gmail_bin = shutil.which("gmail") or "gmail"
+
     env = os.environ.copy()
     env["AGY_ACCOUNT"] = "areebazhar3@gmail.com"
     cmd = [
-        "gmail", "mutate", "create-draft",
+        gmail_bin, "mutate", "create-draft",
         "--to", to_email,
         "--subject", subject,
         "--body-file", body_file,
         "--md"
     ]
-    if cv_path and os.path.exists(cv_path):
-        cmd.extend(["--file", cv_path])
+    if resolved_cv and os.path.exists(resolved_cv):
+        cmd.extend(["--file", resolved_cv])
 
     try:
-        res = subprocess.run(cmd, capture_output=True, text=True, env=env, shell=True)
+        res = subprocess.run(cmd, capture_output=True, text=True, env=env)
         if res.returncode == 0:
             draft_id_match = re.search(r"([0-9a-f]{16})", res.stdout)
             return draft_id_match.group(1) if draft_id_match else "DRAFT_CREATED_OK"

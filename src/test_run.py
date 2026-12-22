@@ -1,4 +1,5 @@
 import json
+import os
 from job_evaluator import load_profile, evaluate_job, generate_cover_letter
 
 # Comprehensive sample batch from LinkedIn, Indeed, Glassdoor, Rozee.pk, PakTechJobs, Wellfound
@@ -96,7 +97,9 @@ sample_jobs = [
 ]
 
 def run_test():
-    profile_path = "C:/Users/areeb/.gemini/antigravity/scratch/job_application_automation/config/candidate_profile.json"
+    profile_path = os.path.abspath(
+        os.path.join(os.path.dirname(__file__), "..", "config", "candidate_profile.json")
+    )
     profile = load_profile(profile_path)
 
     print("================================================================================")

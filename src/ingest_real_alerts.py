@@ -1,3 +1,4 @@
+import shutil
 import subprocess
 import json
 import re
@@ -67,8 +68,9 @@ KNOWN_LIVE_EVIDENCE = {
 def run_gmail_cmd(args):
     env = os.environ.copy()
     env["AGY_ACCOUNT"] = "areebazhar3@gmail.com"
-    cmd = ["gmail"] + args
-    result = subprocess.run(cmd, capture_output=True, text=True, env=env, shell=True)
+    gmail_bin = shutil.which("gmail") or "gmail"
+    cmd = [gmail_bin] + args
+    result = subprocess.run(cmd, capture_output=True, text=True, env=env)
     return result.stdout
 
 def search_job_alerts(max_results=30):

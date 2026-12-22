@@ -5,7 +5,7 @@
     "phone": "+92 301 2343423",
     "location": "Karachi, Pakistan",
     "github_url": "https://github.com/AREEB-AZHAR",
-    "cv_directory": "C:\\Users\\areeb\\Desktop\\cv"
+    "cv_directory": "cvs"
   },
   "job_search_criteria": {
     "domains": [
@@ -49,10 +49,10 @@
     "notice_period": "Immediate"
   },
   "cv_mappings": {
-    "full_stack": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
-    "ai_ml": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
-    "flutter": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Flutter Developer Resume PDF.pdf",
-    "game_dev": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Game Developer.pdf",
-    "rust_blockchain": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Rust_Blockchain_CV.pdf"
+    "full_stack": "cvs/Areeb_Azhar_Full_Stack_Web_CV.pdf",
+    "ai_ml": "cvs/Areeb Azhar - AI Resume PDF.pdf",
+    "flutter": "cvs/Areeb Azhar - Flutter Developer Resume PDF.pdf",
+    "game_dev": "cvs/Areeb Azhar - Game Developer.pdf",
+    "rust_blockchain": "cvs/Areeb_Azhar_Rust_Blockchain_CV.pdf"
   }
 }

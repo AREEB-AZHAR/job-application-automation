@@ -183,16 +183,21 @@ The system enforces a strict 4-tier deduplication check before evaluating or sub
 
 ---
 
-## ⚙️ Daily Scheduled Automation (`src/daily_automation.py`)
+## ⚙️ Daily Scheduled Automation (Local & Remote Cloud)
 
-- **Schedule**: Recurring daily via autonomous scheduler.
+- **Schedule**: `CRON_TZ=Asia/Karachi 0 8 * * *` (daily at 8:00 AM PKT / 03:00 UTC).
+- **Remote Cloud Mode (Antigravity Remote Agents)**:
+  - Self-contained repo rules live in [`AGENTS.md`](./AGENTS.md) and the ready-to-paste Cloud Automation prompt + cutover checklist live in [`docs/REMOTE_AUTOMATION_PROMPT.md`](./docs/REMOTE_AUTOMATION_PROMPT.md).
+  - Domain PDF CVs are bundled under [`cvs/`](./cvs/) with repo-relative paths in [`config/candidate_profile.json`](./config/candidate_profile.json) so cloud/Linux runs work without local Windows paths (note: because this repository is public for GitHub Pages, the 5 mapped PDF CVs in `cvs/` are publicly downloadable).
+  - All `gmail` CLI subprocess calls run cross-platform (`shell=False` + `shutil.which("gmail")`), and font rendering falls back cleanly to Linux DejaVu/Liberation fonts in `src/submission_verifier.py`.
+  - Channel 2 non-email portal roles (Easy Apply / SmartApply / ATS) are never auto-marked `APPLIED` without live browser verification; in headless cloud runs they are logged in the **Pending In-App Browser Queue**.
 - **Autonomous Flow**:
-  1. Ingests Gmail alert digests received in the last 24 hours across LinkedIn, Glassdoor, and Indeed.
+  1. Ingests Gmail alert digests received in the last 7 days (`newer_than:7d`) across LinkedIn, Glassdoor, Indeed, and company ATS portals, and audits offers/interviews/confirmations/bounces.
   2. Runs 4-tier deduplication check against `data/applications.json`.
-  3. Screens remaining roles for junior/entry-level criteria (`<= 1 year of experience`).
-  4. Audits closed postings and extracts alternate HR contact routes.
-  5. Executes unattended submissions via direct email (Channel 1) or LinkedIn Easy Apply (Channel 2).
-  6. Updates dual-ledger persistence and refreshes the live dashboard.
+  3. Screens remaining roles against live JDs for junior/entry-level criteria (`<= 1 year of experience`).
+  4. Audits closed postings and extracts alternate HR contact routes (emailing only if eligible `<= 1 yr`).
+  5. Executes live direct recruiter emails (Channel 1) via Gmail plugin and queues/submits portal roles (Channel 2) only with verified browser receipts.
+  6. Exports `web/data.json` + proofs via `src/export_static_web.py` and pushes to `master` and `gh-pages`.
 
 ---
 
@@ -200,10 +205,14 @@ The system enforces a strict 4-tier deduplication check before evaluating or sub
 
 ```
 job_application_automation/
+├── AGENTS.md                          # Self-contained Remote & Local agent rules (auto-loaded in cloud)
 ├── README.md                          # Documentation, architecture & setup instructions
 ├── config/
-│   ├── candidate_profile.json         # Active candidate profile, screening answers & CV mapping
+│   ├── candidate_profile.json         # Active candidate profile, screening answers & repo-relative CV paths
 │   └── candidate_profile.template.json # Template schema
+├── cvs/                               # 5 domain-mapped PDF CVs for cross-platform remote email dispatch
+├── docs/
+│   └── REMOTE_AUTOMATION_PROMPT.md    # Antigravity Web Cloud Automation prompt & cutover checklist
 ├── src/
 │   ├── daily_automation.py            # Unified daily automation engine (dedup, alert scan & dispatch)
 │   ├── assistant.py                   # Central coordinator (batch ingestion, evaluation & pipeline)
@@ -234,11 +243,11 @@ job_application_automation/
 ## 🛠️ Prerequisites & Environment Setup
 
 - **Python**: Version 3.10 or higher.
-- **Operating System**: Windows (tested on Windows 11 with PowerShell).
+- **Operating System**: Cross-platform — Linux (Antigravity Remote Agents / cloud) and Windows (tested on Windows 11 with PowerShell).
 - **Python Libraries**: `Pillow` (for composite audit generation) and `beautifulsoup4` (for HTML alert parsing).
 - **Connected Integrations**:
   - **Official Gmail Plugin**: Connected to `areebazhar3@gmail.com` for alert scanning and live application email dispatch.
-  - **Webview Browser / Chromium**: Authenticated session for LinkedIn (`Areeb Azhar`) and ATS web portals.
+  - **Webview Browser / Chromium** *(optional, local Hub runs)*: Authenticated session for LinkedIn and ATS web portals. Cloud/headless runs skip browser auto-submit and output a **Pending In-App Browser Queue**.
 
 To install dependencies:
 ```powershell

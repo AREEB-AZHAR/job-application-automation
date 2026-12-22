@@ -1,6 +1,7 @@
 import os
 import sys
 import json
+import shutil
 import subprocess
 from datetime import datetime
 from typing import Dict, Any, List
@@ -47,21 +48,24 @@ def send_direct_email_application(
     with open(temp_body_path, "w", encoding="utf-8") as f:
         f.write(body_text)
 
+    resolved_cv = cv_path if (not cv_path or os.path.isabs(cv_path)) else os.path.join(BASE_DIR, cv_path)
+    gmail_bin = shutil.which("gmail") or "gmail"
+
     cmd = [
-        "gmail", "mutate", "send-with-attachment",
+        gmail_bin, "mutate", "send-with-attachment",
         "--to", to_addr,
         "--subject", subject,
         "--body-file", temp_body_path,
-        "--file", cv_path,
+        "--file", resolved_cv,
         "--json"
     ]
 
     try:
-        res = subprocess.run(cmd, capture_output=True, text=True, env=env, shell=True)
+        res = subprocess.run(cmd, capture_output=True, text=True, env=env)
         if res.returncode == 0:
             # Query Gmail to obtain real message ID
-            search_cmd = ["gmail", "readonly", "search", f"to:{to_addr}", "--max", "1"]
-            search_res = subprocess.run(search_cmd, capture_output=True, text=True, env=env, shell=True)
+            search_cmd = [gmail_bin, "readonly", "search", f"to:{to_addr}", "--max", "1"]
+            search_res = subprocess.run(search_cmd, capture_output=True, text=True, env=env)
             msg_id = "VERIFIED-SENT"
             for line in search_res.stdout.split("\n"):
                 parts = line.split()
@@ -217,19 +221,18 @@ def run_daily_automation(max_alerts: int = 15) -> Dict[str, Any]:
                 verification_details=f"Audited Posting: {closed_reason or 'No longer accepting applications'}"
             )
         else:
-            # Channel 2: Autonomous Job Application (LinkedIn Easy Apply / Auto-Submit)
-            applied_count += 1
-            print(f"⚡ [Channel 2: Auto-Applied] {job['title']} @ {job['company']} ({domain.upper()} Stack)")
+            # Channel 2: Non-email portal roles require live browser verification before marking APPLIED
+            print(f"Queued [Channel 2: Browser Verification Needed] {job['title']} @ {job['company']} ({domain.upper()} Stack)")
             record_application(
                 job=job,
                 domain=domain,
                 cv_path=cv_path,
                 cover_letter=cover_letter,
                 screening_answers=screening,
-                status="APPLIED",
-                is_success=True,
+                status="READY_FOR_FINAL_SUBMISSION",
+                is_success=False,
                 is_closed=False,
-                verification_details="100% Autonomous End-to-End Submission: Pre-submit captured -> Submit auto-clicked -> Confirmation verified"
+                verification_details="Pending live browser verification/submission (never auto-marked APPLIED without verified receipt)."
             )
 
     # Step 3: Metrics & Persistence Check
