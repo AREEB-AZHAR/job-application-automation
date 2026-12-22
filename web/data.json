@@ -1,22 +1,22 @@
 {
   "metrics": {
-    "total_scanned": 534,
+    "total_scanned": 543,
     "total_qualified": 51,
-    "total_disqualified": 483,
-    "total_applications": 126,
-    "total_applied": 21,
-    "total_closed": 32,
+    "total_disqualified": 492,
+    "total_applications": 133,
+    "total_applied": 25,
+    "total_closed": 35,
     "total_action_needed": 2,
-    "total_email_applied": 12,
+    "total_email_applied": 16,
     "total_easy_apply": 10,
     "total_test_records": 51,
-    "total_verified": 61,
+    "total_verified": 68,
     "total_errors": 0,
-    "application_rate": 3.9,
+    "application_rate": 4.6,
     "by_status": {
+      "NO_LONGER_ACCEPTING_APPLICATIONS": 32,
+      "APPLIED_VIA_DIRECT_EMAIL": 14,
       "APPLIED": 12,
-      "NO_LONGER_ACCEPTING_APPLICATIONS": 29,
-      "APPLIED_VIA_DIRECT_EMAIL": 10,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
       "DISQUALIFIED_DURING_AUDIT": 27,
@@ -26,32 +26,32 @@
       "READY_FOR_FINAL_SUBMISSION": 1
     },
     "by_domain": {
-      "flutter": 2,
-      "full_stack": 52,
-      "game_dev": 4,
+      "flutter": 4,
+      "full_stack": 56,
+      "game_dev": 5,
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
       "ai_ml": 11
     },
     "disqualification_reasons": {
+      "Out of scope": 303,
       "Requires > 1 yr exp": 35,
-      "Out of scope": 294,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
     },
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 534
+        "count": 543
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 483
+        "count": 492
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 32
+        "count": 35
       },
       {
         "stage": "Action Needed (Captcha Gate)",
@@ -59,17 +59,200 @@
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 21
+        "count": 25
       }
     ],
     "chart_channels": {
       "LinkedIn Easy Apply": 10,
-      "Direct Recruiter Email": 12,
+      "Direct Recruiter Email": 16,
       "Company ATS Portal": 2,
-      "Closed / Inactive Audits": 32
+      "Closed / Inactive Audits": 35
     }
   },
   "applications": [
+    {
+      "id": "job_135",
+      "source": "LinkedIn Alerts",
+      "title": "Mobile Application Developer",
+      "company": "Barqsol Technologies",
+      "location": "Lahore District, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4495974650/",
+      "domain": "flutter",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Flutter Developer Resume PDF.pdf",
+      "cover_letter": "Audited closed LinkedIn posting for Mobile Application Developer (1-2 years) at Barqsol Technologies.",
+      "screening_answers": {},
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CLOSED-POSTING",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Live LinkedIn guest API audit (2026-12-23): 'No longer accepting applications' (1-2 years Mobile App Dev). No direct recruiter email specified.",
+      "pre_submit_snapshot": "/proofs/job_135/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_135/post_submit.png",
+      "applied_at": "2026-12-22T21:50:00.000Z",
+      "updated_at": "2026-12-22T21:50:00.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_134",
+      "source": "LinkedIn Alerts",
+      "title": "Web Developer",
+      "company": "Nexunity (SMC-Private) Limited",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4501139607/",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Audited closed LinkedIn posting for Web Developer (1-3 years) at Nexunity (SMC-Private) Limited.",
+      "screening_answers": {},
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CLOSED-POSTING",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Live LinkedIn guest API audit (2026-12-23): 'No longer accepting applications' (1-3 years Web Developer, Karachi). No direct recruiter email specified.",
+      "pre_submit_snapshot": "/proofs/job_134/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_134/post_submit.png",
+      "applied_at": "2026-12-22T21:50:00.000Z",
+      "updated_at": "2026-12-22T21:50:00.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_133",
+      "source": "LinkedIn Alerts",
+      "title": "Associate Software Engineer",
+      "company": "CureMD",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4502159235/",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Audited closed LinkedIn posting for Associate Software Engineer at CureMD.",
+      "screening_answers": {},
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CLOSED-POSTING",
+      "verification_status": "CLOSED_BY_EMPLOYER",
+      "verification_details": "Live LinkedIn guest API audit (2026-12-23): 'No longer accepting applications' (Associate / Fresh / Junior Software Engineer, Lahore). No direct recruiter email specified.",
+      "pre_submit_snapshot": "/proofs/job_133/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_133/post_submit.png",
+      "applied_at": "2026-12-22T21:50:00.000Z",
+      "updated_at": "2026-12-22T21:50:00.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_132",
+      "source": "Glassdoor Alerts + Direct Recruiter Email",
+      "title": "React Native Developer Intern",
+      "company": "EVISION TECHNO SERVICES",
+      "location": "Islamabad, Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/react-native-developer-intern-evision-techno-services-JV_KO0,29.htm?jl=1010353641095",
+      "domain": "flutter",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Flutter Developer Resume PDF.pdf",
+      "cover_letter": "Dear Hiring Team at Evision Techno Services (Pvt) Ltd,\n\nI am writing to apply for the React Native Developer Intern position at Evision Techno Services in Islamabad.\n\nI am a BS Software Engineering graduate from Iqra University, Karachi (September 2026; 88.1st percentile on the National Student Competency Test) with hands-on cross-platform mobile and React/TypeScript development experience, and I am immediately available to join your team.\n\nRelevant mobile and React engineering highlights:\n- React, TypeScript & Component Architecture: Built CryptoTrader using React 19, TypeScript, Vite, and Zustand with responsive UI components, modular state management, and real-time API integration.\n- Cross-Platform Mobile Development: Built cross-platform mobile applications with Flutter/Dart, REST API integration, local persistence, and clean mobile navigation patterns\u2014giving me a fast ramp-up into React Native screens, hooks, and native modules.\n- Engineering Hygiene & Availability: Strong command of JavaScript (ES6+), Git branching/PR workflows, API testing, and debugging, with immediate availability.\n\nI have attached my Mobile Developer CV for your review, and my projects are available at https://github.com/AREEB-AZHAR. I would welcome the opportunity to contribute to Evision Techno Services' mobile development team.\n\nBest regards,\n\nAreeb Azhar\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR\nLinkedIn: https://www.linkedin.com/in/areeb-azhar-a15b802b3/\n",
+      "screening_answers": {
+        "experience": "Fresh Graduate / Intern",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "alt_email": "info@evisionsystem.com",
+      "alt_subject": "Application: React Native Developer Intern - Areeb Azhar",
+      "confirmation_id": "GMAIL-MSG-1a29fbacad10dc32",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Glassdoor alert (1a296dc721696b3e, jobListingId 1010353641095) verified React Native Developer Intern -> Direct email & Mobile CV dispatched to info@evisionsystem.com (Verified Gmail msg 1a29fbacad10dc32).",
+      "pre_submit_snapshot": "/proofs/job_132/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_132/post_submit.png",
+      "applied_at": "2026-12-22T21:49:08.000Z",
+      "updated_at": "2026-12-22T21:49:08.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_131",
+      "source": "Glassdoor Alerts + Direct Recruiter Email",
+      "title": "SQA Engineer (Junior) / SQA Intern",
+      "company": "Sidat Technologies & Digital",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/sqa-engineer-junior-sqa-intern-sidat-technologies-digital-JV_KO0,30.htm?jl=1010354691337",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Dear Technology Recruitment Team at Sidat Technologies & Digital,\n\nI am writing to apply for the SQA Engineer (Junior) / SQA Intern position in Karachi.\n\nI am a BS Software Engineering graduate from Iqra University, Karachi (September 2026; 88.1st percentile on the National Student Competency Test), based in Karachi and immediately available for full-time work. Alongside full-stack web and API engineering, I bring disciplined quality assurance habits\u2014covering test case design, regression testing, API verification, defect reporting, and debugging.\n\nRelevant highlights of my background:\n- Software Quality & Testing Foundations: Experienced in testing RESTful APIs with Postman, inspecting frontend/network behavior via Chrome DevTools, writing structured test cases, and validating edge cases across web and mobile applications.\n- Full-Stack Engineering Context: Built CryptoTrader (React 19, TypeScript, Vite, Zustand) and IqraDegreeChain (TypeScript/Express REST API gateway with Hyperledger Fabric), giving me strong white-box and black-box debugging awareness.\n- Collaboration & Immediate Availability: Comfortable with Git workflows, Agile sprints, clear bug documentation, and on-site/hybrid work in Karachi starting immediately.\n\nI have attached my Software Engineering CV for your review. I would welcome the opportunity to contribute to Sidat Technologies & Digital's quality assurance team.\n\nBest regards,\n\nAreeb Azhar\nKarachi, Pakistan\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR\nLinkedIn: https://www.linkedin.com/in/areeb-azhar-a15b802b3/\n",
+      "screening_answers": {
+        "experience": "Junior / Fresh Graduate Intern",
+        "location": "Karachi, Pakistan",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "alt_email": "technology.recruitment@sidathyder.com.pk",
+      "alt_subject": "Application: SQA Engineer (Junior) / SQA Intern - Areeb Azhar",
+      "confirmation_id": "GMAIL-MSG-1a29fbac28ac3f81",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Glassdoor alert (1a2941ecb346aea4, jobListingId 1010354691337) verified SQA Engineer (Junior) / SQA Intern (Karachi) -> Direct email & Full-Stack CV dispatched to technology.recruitment@sidathyder.com.pk (Verified Gmail msg 1a29fbac28ac3f81).",
+      "pre_submit_snapshot": "/proofs/job_131/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_131/post_submit.png",
+      "applied_at": "2026-12-22T21:49:06.000Z",
+      "updated_at": "2026-12-22T21:49:06.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_130",
+      "source": "LinkedIn Alerts + Direct Recruiter Email",
+      "title": "Unity Developer",
+      "company": "Gamivision",
+      "location": "Lahore, Punjab, Pakistan (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4502441694/",
+      "domain": "game_dev",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Game Developer.pdf",
+      "cover_letter": "Dear Hiring Team at Gamivision,\n\nI am writing to apply for the Unity Developer position (Junior / 1-3 years track) at Gamivision in Johar Town, Lahore.\n\nI am a BS Software Engineering graduate from Iqra University, Karachi (September 2026; 88.1st percentile on the National Student Competency Test) with strong foundations in Object-Oriented Programming (OOP), Data Structures and Algorithms, C#, C++, and hands-on game development experience in Unity. I am also actively building with AI-assisted and agentic coding workflows to accelerate gameplay prototyping, debugging, and iteration.\n\nRelevant highlights for Gamivision:\n- Unity & C# Gameplay Engineering: Hands-on experience designing and implementing gameplay mechanics, physics interactions, UI systems, level logic, and modular C# scripts in Unity.\n- Core CS & Performance Foundations: Solid grounding in OOP, data structures, profiling, memory-conscious coding, and clean Git workflows.\n- AI & Agentic Development Workflows: Daily practical experience using modern AI coding assistants and agentic workflows to improve productivity, code quality, and rapid iteration.\n- Ready for Lahore On-Site: Immediately available for full-time on-site work in Lahore.\n\nI have attached my Game Developer CV for your review, and my public repositories are available at https://github.com/AREEB-AZHAR. I would welcome the opportunity to discuss how I can contribute to Gamivision's upcoming titles.\n\nBest regards,\n\nAreeb Azhar\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR\nLinkedIn: https://www.linkedin.com/in/areeb-azhar-a15b802b3/\n",
+      "screening_answers": {
+        "experience": "Junior / 1-3 years track",
+        "location": "Lahore (ready to relocate)",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "alt_email": "hr@gamivision.com",
+      "alt_subject": "Application: Unity Developer (Junior / 1-3 Years Track) - Areeb Azhar",
+      "confirmation_id": "GMAIL-MSG-1a29fbabbe672b35",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Live LinkedIn JD verified (4502441694, Unity Developer 1-3 yrs, OOP/C#/C++/Agentic AI) -> Direct email & Game Developer CV dispatched to hr@gamivision.com (Verified Gmail msg 1a29fbabbe672b35).",
+      "pre_submit_snapshot": "/proofs/job_130/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_130/post_submit.png",
+      "applied_at": "2026-12-22T21:49:04.000Z",
+      "updated_at": "2026-12-22T21:49:04.000Z",
+      "is_test": false
+    },
+    {
+      "id": "job_129",
+      "source": "Direct Recruiter Email (Reconciled from Gmail Sent)",
+      "title": "Full Stack Developer Intern",
+      "company": "Logistix Express Private Limited",
+      "location": "Karachi (NIC, NED University - On-site)",
+      "url": "https://www.glassdoor.com/job-listing/full-stack-developer-intern-logistix-express-private-limited.htm",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Tailored cover letter dispatched to hr@logistix.express for Full Stack Developer Intern (NIC, NED University Karachi) highlighting IqraDegreeChain, CryptoTrader, React 19, TypeScript, Node.js, Python, SQL, and Git workflows.",
+      "screening_answers": {
+        "experience": "Fresh Graduate Intern",
+        "location": "Karachi (On-site)",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "alt_email": "hr@logistix.express",
+      "alt_subject": "Application: Full Stack Developer Intern - Areeb Azhar",
+      "confirmation_id": "GMAIL-MSG-1a29fadb89524409",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Reconciled from Gmail Sent (2026-12-22T21:34:51Z): Direct recruiter email & Full-Stack CV dispatched to hr@logistix.express (Verified Gmail msg 1a29fadb89524409).",
+      "pre_submit_snapshot": "/proofs/job_129/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_129/post_submit.png",
+      "applied_at": "2026-12-22T21:34:51.000Z",
+      "updated_at": "2026-12-22T21:34:51.000Z",
+      "is_test": false
+    },
     {
       "id": "job_128",
       "source": "LinkedIn Easy Apply",
@@ -4127,6 +4310,87 @@
     }
   ],
   "scanned": [
+    {
+      "title": "Mobile Application Developer",
+      "company": "Barqsol Technologies",
+      "location": "Lahore",
+      "url": "https://www.linkedin.com/jobs/view/4495974650/",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Nexunity (SMC-Private) Limited",
+      "location": "Karachi",
+      "url": "https://www.linkedin.com/jobs/view/4501139607/",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Associate Software Engineer",
+      "company": "CureMD",
+      "location": "Lahore",
+      "url": "https://www.linkedin.com/jobs/view/4502159235/",
+      "source": "LinkedIn Alerts",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Orbhex",
+      "location": "Karachi",
+      "url": "https://pk.indeed.com/viewjob?orbhex",
+      "source": "Indeed Alerts",
+      "status": "DISQUALIFIED_4PLUS_YRS",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "React Native Developer Intern",
+      "company": "EVISION TECHNO SERVICES",
+      "location": "Islamabad",
+      "url": "https://www.glassdoor.com/job-listing/react-native-developer-intern-evision-techno-services-JV_KO0,29.htm?jl=1010353641095",
+      "source": "Glassdoor Alerts",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "SQA Engineer (Junior) / SQA Intern",
+      "company": "Sidat Technologies & Digital",
+      "location": "Karachi",
+      "url": "https://www.glassdoor.com/job-listing/sqa-engineer-junior-sqa-intern-sidat-technologies-digital-JV_KO0,30.htm?jl=1010354691337",
+      "source": "Glassdoor Alerts",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Android Developer",
+      "company": "Dubizzle Labs",
+      "location": "Lahore",
+      "url": "https://www.linkedin.com/jobs/view/4377978754/",
+      "source": "LinkedIn Alerts",
+      "status": "PENDING_HUB_BROWSER",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Clustox",
+      "location": "Lahore",
+      "url": "https://www.linkedin.com/jobs/view/4502167037/",
+      "source": "LinkedIn Alerts",
+      "status": "PENDING_HUB_BROWSER",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
+    {
+      "title": "Unity Developer",
+      "company": "Gamivision",
+      "location": "Lahore",
+      "url": "https://www.linkedin.com/jobs/view/4502441694/",
+      "source": "LinkedIn Alerts",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-22T21:50:00.000Z"
+    },
     {
       "id": "scan_0444",
       "source": "LinkedIn Alerts",
