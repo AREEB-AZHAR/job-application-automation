@@ -28,6 +28,7 @@ Use `AGY_ACCOUNT=areebazhar3@gmail.com` with the connected `gmail` plugin CLI:
    - `gmail readonly search "(indeedapply OR mailer-daemon OR rejected OR application) newer_than:7d" --max 40`
 3. **Reconciliation**:
    - Highlight any return offer, offer letter, assessment invite/deadline, or interview invite at the top of the report.
+   - **Ignored / Scam Senders (Never Highlight as Offers)**: Strictly ignore `CodeAlpha` (`codealpha.tech`, `CodeAlpha Internships`) — flagged by the user as a scam/pay-to-certificate program. Do not report CodeAlpha offer letters or task emails as genuine offers.
    - If an `Indeed Apply` confirmation matches a `READY_FOR_FINAL_SUBMISSION` entry in `data/applications.json`, upgrade it to `APPLIED` (`CONFIRMED_SUBMITTED`) with the real 16-char Gmail Message ID.
    - If `Mail Delivery Subsystem` reports a permanent bounce, annotate `verification_details` on that record and flag it.
 

@@ -14,9 +14,8 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
 ### 🌟 Latest Pipeline Run (December 23, 2026) & Audit Highlights
-- **🎉 OFFER LETTER DETECTED — CodeAlpha AI Internship Program**:
-  - **CodeAlpha Internships** (`update@codealpha.tech`, Gmail Message ID `1a28d76195b1d9dc`, Sat Dec 19, 2026): Official **Artificial Intelligence Internship Offer Letter** issued (Batch: **Dec 20, 2026 – Jan 20, 2027**).
-  - **Assigned Tasks Email** (`archana@codealpha.tech`, Gmail Message ID `1a28e37e5b125a4d`, Sat Dec 19, 2026): Task folder shared with **Submission Deadline: January 20, 2027** (complete 2–3 mandatory AI tasks and upload to GitHub).
+- **Inbox Audit (Return Offers, Confirmations & Bounces)**:
+  - **0 genuine new return offers / job offers / interview invites** in the last 14 days (ignored `CodeAlpha Internships` per user scam-exclusion rule).
   - **0 new Mail Delivery Subsystem bounces** and **0 new Indeed Apply confirmations** in the last 7 days.
 - **Rolling 7-Day Alert Scan & Live Multi-Channel Execution (December 23, 2026)**:
   - Scanned **63 Gmail alert emails** across LinkedIn (63 new job IDs fetched via live guest API), Glassdoor (59 new listings), Indeed (2 match alerts), and ATS portals (TSS Pakistan, Google Careers), expanding the scanned registry to **543 opportunities** (133 tracked records).
