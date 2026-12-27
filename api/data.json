@@ -3,20 +3,20 @@
     "total_scanned": 577,
     "total_qualified": 51,
     "total_disqualified": 526,
-    "total_applications": 136,
-    "total_applied": 28,
+    "total_applications": 138,
+    "total_applied": 30,
     "total_closed": 35,
     "total_action_needed": 2,
-    "total_email_applied": 19,
-    "total_easy_apply": 10,
+    "total_email_applied": 20,
+    "total_easy_apply": 11,
     "total_test_records": 51,
-    "total_verified": 68,
+    "total_verified": 69,
     "total_errors": 0,
-    "application_rate": 4.9,
+    "application_rate": 5.2,
     "by_status": {
       "NO_LONGER_ACCEPTING_APPLICATIONS": 32,
-      "APPLIED_VIA_DIRECT_EMAIL": 17,
-      "APPLIED": 12,
+      "APPLIED_VIA_DIRECT_EMAIL": 18,
+      "APPLIED": 13,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
       "DISQUALIFIED_DURING_AUDIT": 27,
@@ -27,12 +27,12 @@
     },
     "by_domain": {
       "flutter": 4,
-      "full_stack": 59,
+      "full_stack": 60,
       "game_dev": 5,
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
-      "ai_ml": 11
+      "ai_ml": 12
     },
     "disqualification_reasons": {
       "Out of scope": 337,
@@ -59,12 +59,12 @@
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 28
+        "count": 30
       }
     ],
     "chart_channels": {
-      "LinkedIn Easy Apply": 10,
-      "Direct Recruiter Email": 19,
+      "LinkedIn Easy Apply": 11,
+      "Direct Recruiter Email": 20,
       "Company ATS Portal": 2,
       "Closed / Inactive Audits": 35
     }
@@ -4406,6 +4406,72 @@
       "applied_at": "2026-12-25T11:07:41.645856",
       "updated_at": "2026-12-25T11:07:41.645856",
       "created_at": "2026-12-25T11:07:41.645856"
+    },
+    {
+      "id": "job_139",
+      "source": "LinkedIn Easy Apply",
+      "title": "AI Agent Optimization Developer",
+      "company": "ibex",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4504993751/",
+      "description": "AI Agent Optimization Developer at ibex (Lahore, On-site, 12-month contract, 1-4 yrs Chatbot/Conversational AI/CX tech, APIs/JSON, Claude/ChatGPT). Submitted live via LinkedIn Easy Apply with Areeb_Azhar_Full_Stack_Web_CV.pdf (saved resume); verified confirmation: Application status: Application submitted now.",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate",
+        "current_salary": "0",
+        "expected_salary": "80000"
+      },
+      "status": "APPLIED",
+      "is_closed": false,
+      "is_test": false,
+      "confirmation_id": "LINKEDIN_EASY_APPLY_4504993751",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "Submitted live via LinkedIn Easy Apply on 2026-12-28 using saved Areeb_Azhar_Full_Stack_Web_CV.pdf. Live job page verified: Application status: Application submitted now.",
+      "pre_submit_snapshot": "/proofs/job_139/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_139/post_submit.png",
+      "applied_at": "2026-12-28T01:16:13.776013",
+      "updated_at": "2026-12-28T01:16:13.776013",
+      "created_at": "2026-12-28T01:16:13.776013"
+    },
+    {
+      "id": "job_140",
+      "source": "Direct Recruiter Email (LinkedIn Alert)",
+      "title": "Frontend Developer",
+      "company": "Clustox",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4502167037/",
+      "description": "Frontend Developer at Clustox (Lahore, 1-4 yrs TypeScript/JavaScript/Angular/REST APIs; LinkedIn Job ID 4502167037). Live direct email dispatched to hr@clustox.com with Full-Stack Web CV attached.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Dear Clustox HR Team,\n\nI am writing to apply for the Frontend Developer position (Lahore, LinkedIn Job ID: 4502167037) at Clustox. As a BS Software Engineering graduate from Iqra University, Karachi, with hands-on experience in modern TypeScript/JavaScript frontend engineering, responsive UI architecture, and REST API integration, I am excited about the opportunity to contribute to Clustox's client web applications.\n\nHighlights of my technical background:\n- Frontend Engineering: Strong command of TypeScript, JavaScript (ES6+), HTML5, CSS3/SCSS, component-based architecture, routing, state management, and REST API integration (with React and adaptability across Angular/RxJS ecosystems).\n- Engineering Rigor & Tooling: Daily hands-on workflow with Git/GitHub, unit/integration testing, and clean, maintainable UI code (public portfolio at https://github.com/AREEB-AZHAR).\n- Immediate Availability: Ready to relocate to Lahore and join full-time immediately.\n\nPlease find my updated CV attached for your consideration. I would welcome the opportunity to discuss how I can contribute to the Clustox engineering team.\n\nBest regards,\nAreeb Azhar\nBS Software Engineering | Iqra University, Karachi\nEmail: areebazhar3@gmail.com\nPhone: +92 301 2343423\nGitHub: https://github.com/AREEB-AZHAR\nLocation: Karachi, Pakistan (Open to relocate to Lahore)\n",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "hr@clustox.com",
+      "alt_subject": "Application: Frontend Developer (Lahore) - Areeb Azhar",
+      "confirmation_id": "1a2b92537a737b43",
+      "verification_status": "VERIFIED_GMAIL_SENT",
+      "verification_details": "Live email dispatched via Gmail API to hr@clustox.com with Areeb_Azhar_Full_Stack_Web_CV.pdf attached. Verified Gmail Message ID: 1a2b92537a737b43.",
+      "pre_submit_snapshot": "/proofs/job_140/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_140/post_submit.png",
+      "applied_at": "2026-12-28T01:16:13.776013",
+      "updated_at": "2026-12-28T01:16:13.776013",
+      "created_at": "2026-12-28T01:16:13.776013"
     }
   ],
   "scanned": [
@@ -13016,7 +13082,7 @@
       "company": "ibex",
       "location": "Lahore, Punjab, Pakistan",
       "url": "https://www.linkedin.com/jobs/view/4504993751/",
-      "status": "PENDING_BROWSER_QUEUE",
+      "status": "APPLIED",
       "scanned_at": "2026-12-25T11:07:41.645856"
     },
     {
@@ -13115,7 +13181,7 @@
       "company": "SEGRA UK",
       "location": "Islamabad, Pakistan",
       "url": "https://pk.indeed.com/",
-      "status": "PENDING_BROWSER_QUEUE",
+      "status": "DISQUALIFIED_DURING_AUDIT",
       "scanned_at": "2026-12-25T11:07:41.645856"
     },
     {
