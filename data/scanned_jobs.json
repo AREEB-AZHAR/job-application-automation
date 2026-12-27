@@ -8606,7 +8606,7 @@
     "company": "ibex",
     "location": "Lahore, Punjab, Pakistan",
     "url": "https://www.linkedin.com/jobs/view/4504993751/",
-    "status": "PENDING_BROWSER_QUEUE",
+    "status": "APPLIED",
     "scanned_at": "2026-12-25T11:07:41.645856"
   },
   {
@@ -8705,7 +8705,7 @@
     "company": "SEGRA UK",
     "location": "Islamabad, Pakistan",
     "url": "https://pk.indeed.com/",
-    "status": "PENDING_BROWSER_QUEUE",
+    "status": "DISQUALIFIED_DURING_AUDIT",
     "scanned_at": "2026-12-25T11:07:41.645856"
   },
   {
