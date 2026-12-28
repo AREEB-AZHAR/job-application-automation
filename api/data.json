@@ -1,21 +1,21 @@
 {
   "metrics": {
-    "total_scanned": 577,
+    "total_scanned": 590,
     "total_qualified": 51,
-    "total_disqualified": 526,
-    "total_applications": 138,
-    "total_applied": 30,
+    "total_disqualified": 539,
+    "total_applications": 141,
+    "total_applied": 32,
     "total_closed": 35,
-    "total_action_needed": 2,
-    "total_email_applied": 20,
+    "total_action_needed": 3,
+    "total_email_applied": 23,
     "total_easy_apply": 11,
     "total_test_records": 51,
     "total_verified": 69,
     "total_errors": 0,
-    "application_rate": 5.2,
+    "application_rate": 5.4,
     "by_status": {
       "NO_LONGER_ACCEPTING_APPLICATIONS": 32,
-      "APPLIED_VIA_DIRECT_EMAIL": 18,
+      "APPLIED_VIA_DIRECT_EMAIL": 20,
       "APPLIED": 13,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
@@ -23,19 +23,19 @@
       "TEST_DUPLICATE_PRUNED": 3,
       "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 1,
       "NOT_INTERESTED_BY_USER": 2,
-      "READY_FOR_FINAL_SUBMISSION": 1
+      "READY_FOR_FINAL_SUBMISSION": 2
     },
     "by_domain": {
       "flutter": 4,
-      "full_stack": 60,
+      "full_stack": 61,
       "game_dev": 5,
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
-      "ai_ml": 12
+      "ai_ml": 14
     },
     "disqualification_reasons": {
-      "Out of scope": 337,
+      "Out of scope": 350,
       "Requires > 1 yr exp": 35,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
@@ -43,11 +43,11 @@
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 577
+        "count": 590
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 526
+        "count": 539
       },
       {
         "stage": "Closed / Moved On by Hirer",
@@ -55,17 +55,17 @@
       },
       {
         "stage": "Action Needed (Captcha Gate)",
-        "count": 2
+        "count": 3
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 30
+        "count": 32
       }
     ],
     "chart_channels": {
       "LinkedIn Easy Apply": 11,
-      "Direct Recruiter Email": 20,
-      "Company ATS Portal": 2,
+      "Direct Recruiter Email": 23,
+      "Company ATS Portal": 3,
       "Closed / Inactive Audits": 35
     }
   },
@@ -4472,6 +4472,105 @@
       "applied_at": "2026-12-28T01:16:13.776013",
       "updated_at": "2026-12-28T01:16:13.776013",
       "created_at": "2026-12-28T01:16:13.776013"
+    },
+    {
+      "id": "job_141",
+      "source": "Direct Recruiter Email (Glassdoor Alert)",
+      "title": "AI Tools & Automation Developer (Entry-Level)",
+      "company": "Emenac",
+      "location": "Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010361854529",
+      "description": "AI Tools & Automation Developer (Entry-Level) at Emenac (Pakistan; Glassdoor Job ID 1010361854529; Entry-Level AI/Automation eligible). Live direct email dispatched to hr@emenac.com with Areeb Azhar - AI Resume PDF.pdf attached.",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
+      "cover_letter": "Dear Emenac HR Team,\n\nI am writing to express my strong interest in the AI Tools and Automation Developer (Entry-Level) position listed in Pakistan (Glassdoor Job ID: 1010361854529).\n\nI am a BS Software Engineering graduate from Iqra University, Karachi, with practical experience building AI-powered workflows, LLM integrations, Python automation scripts, and full-stack web tools (React, Node.js, TypeScript, Python). I enjoy turning manual processes into reliable, production-ready automated pipelines and am eager to bring that energy to Emenac's engineering team.\n\nPlease find my AI/ML and Automation CV attached for your review. You can also explore my projects on GitHub at https://github.com/AREEB-AZHAR. I am available for immediate joining.\n\nThank you for your time and consideration.\n\nBest regards,\nAreeb Azhar\nBS Software Engineering Graduate\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "hr@emenac.com",
+      "alt_subject": "Application: AI Tools and Automation Developer (Entry-Level) - Areeb Azhar",
+      "confirmation_id": "1a2bb5787c1babbd",
+      "verification_status": "VERIFIED_GMAIL_SENT",
+      "verification_details": "Live email dispatched via Gmail API to hr@emenac.com with Areeb Azhar - AI Resume PDF.pdf attached. Verified Gmail Message ID: 1a2bb5787c1babbd (0 bounces).",
+      "pre_submit_snapshot": "/proofs/job_141/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_141/post_submit.png",
+      "applied_at": "2026-12-28T11:31:52.959507",
+      "updated_at": "2026-12-28T11:31:52.959507",
+      "created_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "id": "job_142",
+      "source": "Direct Recruiter Email (Glassdoor Alert)",
+      "title": "Associate Full Stack Developer",
+      "company": "Digixvalley",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010360685273",
+      "description": "Associate Full Stack Developer at Digixvalley (Lahore, Pakistan; Glassdoor Job ID 1010360685273; Associate React/Node.js eligible). Live direct email dispatched to hr@digixvalley.com with Areeb_Azhar_Full_Stack_Web_CV.pdf attached.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "Dear Digixvalley HR Team,\n\nI am writing to apply for the Associate Full Stack Developer position in Lahore (Glassdoor Job ID: 1010360685273).\n\nI am a BS Software Engineering graduate from Iqra University with hands-on full-stack web development experience in React, Node.js, TypeScript, JavaScript, REST APIs, and relational/NoSQL databases. I thrive in collaborative engineering teams, write clean maintainable code, and am eager to contribute to Digixvalley's client and product builds from day one.\n\nI have attached my Full-Stack Web Development CV for your review, and my code portfolio is available at https://github.com/AREEB-AZHAR. I am available to start immediately and open to relocating to Lahore.\n\nThank you for your time and consideration.\n\nBest regards,\nAreeb Azhar\nBS Software Engineering Graduate\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "hr@digixvalley.com",
+      "alt_subject": "Application: Associate Full Stack Developer (Lahore) - Areeb Azhar",
+      "confirmation_id": "1a2bb57900a1219c",
+      "verification_status": "VERIFIED_GMAIL_SENT",
+      "verification_details": "Live email dispatched via Gmail API to hr@digixvalley.com with Areeb_Azhar_Full_Stack_Web_CV.pdf attached. Verified Gmail Message ID: 1a2bb57900a1219c (0 bounces).",
+      "pre_submit_snapshot": "/proofs/job_142/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_142/post_submit.png",
+      "applied_at": "2026-12-28T11:31:52.959507",
+      "updated_at": "2026-12-28T11:31:52.959507",
+      "created_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "id": "job_143",
+      "source": "LinkedIn Job Alert (Direct Email Bounced -> Browser Queue)",
+      "title": "Software Intern",
+      "company": "Oncius",
+      "location": "Islamabad, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4447346834/",
+      "description": "Software Intern (Python / Web Scraping & AI/CV Data Pipelines) at Oncius (Islamabad, Pakistan; LinkedIn Job ID 4447346834; Fresh BS CS/SE Graduate eligible). Direct email attempt to careers@oncius.com (Sent ID 1a2bb57797852c6e) bounced permanently (550 5.1.0 Recipient not found, Bounce ID 1a2bb57853be6749). Queued for LinkedIn Easy Apply in Hub browser.",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
+      "cover_letter": "Dear Oncius Hiring Team,\n\nI am writing to apply for the Software Intern (Python / Web Scraping & AI Data Pipelines) position in Islamabad (LinkedIn Job ID: 4447346834).\n\nI am a recent BS Software Engineering graduate from Iqra University, Karachi, with hands-on experience in Python, automated web scraping and data extraction (Playwright, Selenium, BeautifulSoup, REST APIs), structured data processing (JSON, CSV, SQLite/PostgreSQL), and AI/computer vision workflows. I am excited by Oncius's work in visual intelligence and would love to contribute to building reliable, scalable data extraction pipelines for your AI models.\n\nI have attached my AI/ML & Python Software Engineering CV for your review, and my portfolio and code samples are available on GitHub at https://github.com/AREEB-AZHAR. I am available to join immediately and relocate/collaborate as needed.\n\nThank you for your time and consideration.\n\nBest regards,\nAreeb Azhar\nBS Software Engineering Graduate\nPhone: +92 301 2343423\nEmail: areebazhar3@gmail.com\nGitHub: https://github.com/AREEB-AZHAR",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "READY_FOR_FINAL_SUBMISSION",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "careers@oncius.com",
+      "alt_subject": "Application: Software Intern (Python and Web Scraping) - Areeb Azhar",
+      "confirmation_id": "1a2bb57797852c6e",
+      "verification_status": "EMAIL_BOUNCED_550_PENDING_BROWSER",
+      "verification_details": "Direct email to careers@oncius.com (Message ID: 1a2bb57797852c6e) received permanent bounce 550 5.1.0 Recipient not found (Mail Delivery Subsystem ID: 1a2bb57853be6749). Queued for LinkedIn Easy Apply when Hub browser is open.",
+      "pre_submit_snapshot": "/proofs/job_143/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_143/post_submit.png",
+      "applied_at": "2026-12-28T11:31:52.959507",
+      "updated_at": "2026-12-28T11:31:52.959507",
+      "created_at": "2026-12-28T11:31:52.959507"
     }
   ],
   "scanned": [
@@ -13192,6 +13291,123 @@
       "url": "https://crecentech.com/",
       "status": "PENDING_BROWSER_QUEUE",
       "scanned_at": "2026-12-25T11:07:41.645856"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "AI Tools & Automation Developer (Entry-Level)",
+      "company": "Emenac",
+      "location": "Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010361854529",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "Associate Full Stack Developer",
+      "company": "Digixvalley",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010360685273",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Software Intern",
+      "company": "Oncius",
+      "location": "Islamabad, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4447346834/",
+      "status": "PENDING_BROWSER_QUEUE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Software Development Internship",
+      "company": "Jazba Innovations",
+      "location": "Rawalpindi, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4441796673/",
+      "status": "PENDING_BROWSER_QUEUE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Indeed Match Alert",
+      "title": "InfoSec Trainee",
+      "company": "HBL",
+      "location": "Pakistan",
+      "url": "https://pk.indeed.com/",
+      "status": "PENDING_BROWSER_QUEUE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "Junior Web Developer",
+      "company": "AsiaNet (Pakistan)",
+      "location": "Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010341339159",
+      "status": "PENDING_BROWSER_QUEUE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "CRM & PHP Developer Intern",
+      "company": "Staffviz Systems Private Limited",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.glassdoor.com/job-listing/?jl=1010361954704",
+      "status": "PENDING_BROWSER_QUEUE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Indeed Match Alert",
+      "title": "Principal Full Stack Developer",
+      "company": "A2 Business Consulting LLC",
+      "location": "Pakistan",
+      "url": "https://pk.indeed.com/",
+      "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Android Game Engineer (Reverse Engineering)",
+      "company": "SkyPlay Media",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4504711375/",
+      "status": "DISQUALIFIED_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Associate Quality Engineer Haier Pakistan Lahore",
+      "company": "pakcareers.pk",
+      "location": "Lahore, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4506644562/",
+      "status": "DISQUALIFIED_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Manager - Model Validation (AVP)",
+      "company": "Recruit AI",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4506622465/",
+      "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Senior Flutter Engineer - iOS & Android",
+      "company": "FullStack",
+      "location": "Pakistan (Remote)",
+      "url": "https://www.linkedin.com/jobs/view/4497225976/",
+      "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Computer Vision Engineer (Remote, Contract)",
+      "company": "Smart Working",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4503194403/",
+      "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
+      "scanned_at": "2026-12-28T11:31:52.959507"
     }
   ],
   "candidate": {
