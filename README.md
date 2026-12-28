@@ -13,7 +13,26 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Live Browser & Direct Email Dispatch (December 28, 2026)
+### 🌟 Latest Autonomous Pipeline Run (December 28, 2026 — Morning Dispatch)
+- **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
+  - **0 genuine new return offers / job offers / interview invites** in the last 14 days (strictly ignored `CodeAlpha Internships` per user scam-exclusion rule).
+  - **0 new rejections** and **0 new Indeed Apply confirmations** in the last 7 days; confirmed `ibex` LinkedIn application receipt (`1a2b921dc845c850`).
+  - **1 Instant Bounce Caught & Reconciled (`job_143`)**: Direct email to `careers@oncius.com` (`1a2bb57797852c6e`) returned permanent bounce `550 5.1.0 Recipient not found` (`1a2bb57853be6749`) — annotated on `job_143` (`READY_FOR_FINAL_SUBMISSION`) and queued for LinkedIn Easy Apply (`4447346834`).
+- **Channel 1 — 2 Verified Live Direct Recruiter Email Submissions (`job_141`–`job_142`)**:
+  - **Emenac — AI Tools & Automation Developer (Entry-Level) (`job_141`)**: Sourced from Glassdoor alert (`1010361854529`, Pakistan) -> Dispatched tailored cover letter + `Areeb Azhar - AI Resume PDF.pdf` to `hr@emenac.com` (**Verified Sent Message ID: `1a2bb5787c1babbd`**, 0 bounces, `data/proofs/job_141/`).
+  - **Digixvalley — Associate Full Stack Developer (`job_142`)**: Sourced from Glassdoor alert (`1010360685273`, Lahore) -> Dispatched tailored cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` to `hr@digixvalley.com` (**Verified Sent Message ID: `1a2bb57900a1219c`**, 0 bounces, `data/proofs/job_142/`).
+- **Strict Disqualifications & 4-Tier Deduplication**:
+  - Strictly disqualified **Softech Worldwide — Graduate Trainee Program 2027** (`4505694951`, restricted to 7th/8th-semester students — graduates ineligible), **A2 Business Consulting LLC — Principal Full Stack Developer**, **SkyPlay Media — Android Game Engineer (Reverse Engineering)** (`4504711375`), **FullStack — Senior Flutter Engineer** (`4497225976`, 5+ yrs), **Smart Working — Computer Vision Engineer** (`4503194403`, 5+ yrs), **Softech Worldwide — Full Stack Engineer** (`4505697734`, 4+ yrs), **Google Careers** (Staff/Senior SWE, 8+ yrs), and 10+ senior/non-SWE roles.
+  - Deduplicated **Contour Software — Trainee Software Developer** (`4505495087`, already applied via `job_138`), **Careem — Software Engineer I** (`4455407005`, `NOT_INTERESTED_BY_USER`), and **ibex** (`4504993751`, `APPLIED`).
+- **Pending In-App Browser Queue** (background/scheduled run had no Hub window attached for `webview_browser`):
+  - **Oncius — Software Intern** (Islamabad, Python/Web Scraping/AI, Fresh Grad eligible): `https://www.linkedin.com/jobs/view/4447346834/`
+  - **Jazba Innovations — Software Development Internship** (Rawalpindi): `https://www.linkedin.com/jobs/view/4441796673/`
+  - **HBL — InfoSec Trainee** (Pakistan, Indeed Match Alert `1a2b52c907c41fdf`)
+  - **AsiaNet (Pakistan) — Junior Web Developer** (Pakistan): `https://www.glassdoor.com/job-listing/?jl=1010341339159`
+  - **Staffviz Systems Private Limited — CRM & PHP Developer Intern** (Lahore): `https://www.glassdoor.com/job-listing/?jl=1010361954704`
+- **Updated Live Dashboard Metrics**: **33 Genuine Applications Submitted** (`13` portal + `20` direct email; `32` active in funnel), **3 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`, `Oncius`), **32 Closed Audits**, **590 Opportunities Analyzed**.
+
+### 🌟 Earlier Live Browser & Direct Email Dispatch (December 28, 2026)
 - **Channel 2 — Live LinkedIn Easy Apply Submission (`job_139`)**:
   - **ibex — AI Agent Optimization Developer (`job_139`)**: Verified live LinkedIn JD ([4504993751](https://www.linkedin.com/jobs/view/4504993751/), Lahore On-site, `1–4 yrs` Conversational AI/CX/APIs). Submitted live via LinkedIn Easy Apply using saved `Areeb_Azhar_Full_Stack_Web_CV.pdf` and verified live confirmation (*"Application status: Application submitted · now"*, real browser screenshots in `data/proofs/job_139/`).
 - **Channel 1 — Live Direct Recruiter Email Submission (`job_140`)**:
