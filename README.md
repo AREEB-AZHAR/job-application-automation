@@ -13,7 +13,26 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Autonomous Pipeline Run (December 28, 2026 — Morning Dispatch)
+### 🌟 Latest Autonomous Pipeline Run (December 29, 2026 — Morning Dispatch)
+- **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
+  - **0 genuine new return offers / job offers / interview invites** in the last 14 days (strictly ignored `CodeAlpha Internships` per user scam-exclusion rule).
+  - **0 new rejections** and **0 new Indeed Apply confirmations** in the last 7 days.
+  - **Active Permanent Bounce Flagged (`job_143`)**: Confirmed `Mail Delivery Subsystem` permanent failure (`1a2bb57853be6749`) for `careers@oncius.com` (`550 5.1.0 Recipient not found` on Sent ID `1a2bb57797852c6e`); already reconciled on `job_143` (`READY_FOR_FINAL_SUBMISSION`) and queued for LinkedIn Easy Apply (`4447346834`).
+- **Channel 1 — 1 Verified Live Direct Recruiter Email Submission (`job_144`)**:
+  - **Stingray Technologies (Pvt) Ltd — VR Developer Intern (`job_144`)**: Sourced from LinkedIn Feed post (`urn:li:activity:7541157841487880192`, Karachi, Bahria University PMSTP) -> Dispatched tailored Unity/VR cover letter + `Areeb Azhar - Game Developer.pdf` to `info@stingraytec.com` (**Verified Sent Message ID: `1a2bfc3693773f7c`**, `data/proofs/job_144/`).
+- **Strict Live JD Disqualifications (`job_145`–`job_149`) & 4-Tier Deduplication**:
+  - Strictly disqualified **Softech Worldwide (VIDIZMO) — Graduate Trainee Program 2027** (`job_145`, `4505694951`, explicitly restricted to 7th/8th-semester students — graduates ineligible), **Contour Software — SQA Analyst** (`job_146`, `4505488607`, `3–5 yrs`), **Contour Software — Enterprise IT Analyst** (`job_147`, `4505482548`, `5+ yrs`), **Haier Pakistan (pakcareers.pk) — Associate Quality Engineer** (`job_148`, `4506644562`, `3 yrs`), **Ibtidah Solutions — Full Stack Developer** (`job_149`, `4503812577`, `2 yrs` & closed), plus US-local Glassdoor alerts (`Onboardworks`, `Sahajanand`, `Tarkik`, `IAG Aero`, `Echelix`) and senior Google Careers roles.
+- **Pending In-App Browser Queue** (background/scheduled run had no Hub window attached for `webview_browser`):
+  - **Ambas International — Software Engineer (SWE) - On Site** (Karachi, Rs 140k–230k/mo, Indeed Match Alert `1a2bf77571b32a10` — verify live JD experience & apply if `<= 1 yr`)
+  - **HBL — InfoSec Trainee** (Pakistan, Indeed Match Alert `1a2b52c907c41fdf`)
+  - **Oncius — Software Intern** (Islamabad, Python/Web Scraping/AI, Fresh Grad eligible): `https://www.linkedin.com/jobs/view/4447346834/`
+  - **Staffviz Systems Private Limited — CRM & PHP Developer Intern** (Lahore, Glassdoor `1a2bae9091f0403a`)
+  - **CrecenTech Systems Private Limited — CRM and PHP Developer Intern** (Lahore, Glassdoor `1a2bae9091f0403a`)
+  - **Nabila A. — Android Developer Intern** (LinkedIn Post `https://www.linkedin.com/feed/update/urn:li:activity:7537559572757229568` — open in Hub to extract recruiter email)
+  - **SkyPlay Media — Android Game Engineer (Reverse Engineering)** (`https://www.linkedin.com/jobs/view/4504711375/` — verify experience requirement in Hub)
+- **Updated Live Dashboard Metrics**: **34 Genuine Applications Submitted** (`13` portal + `21` direct email), **3 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`, `Oncius`), **32 Closed Audits**, **597 Opportunities Analyzed** (`147` tracked records).
+
+### 🌟 Previous Autonomous Pipeline Run (December 28, 2026 — Morning Dispatch)
 - **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
   - **0 genuine new return offers / job offers / interview invites** in the last 14 days (strictly ignored `CodeAlpha Internships` per user scam-exclusion rule).
   - **0 new rejections** and **0 new Indeed Apply confirmations** in the last 7 days; confirmed `ibex` LinkedIn application receipt (`1a2b921dc845c850`).

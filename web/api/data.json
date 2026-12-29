@@ -1,25 +1,25 @@
 {
   "metrics": {
-    "total_scanned": 590,
+    "total_scanned": 597,
     "total_qualified": 51,
-    "total_disqualified": 539,
-    "total_applications": 141,
-    "total_applied": 32,
-    "total_closed": 35,
+    "total_disqualified": 546,
+    "total_applications": 147,
+    "total_applied": 33,
+    "total_closed": 36,
     "total_action_needed": 3,
-    "total_email_applied": 23,
+    "total_email_applied": 24,
     "total_easy_apply": 11,
     "total_test_records": 51,
-    "total_verified": 69,
+    "total_verified": 74,
     "total_errors": 0,
-    "application_rate": 5.4,
+    "application_rate": 5.5,
     "by_status": {
       "NO_LONGER_ACCEPTING_APPLICATIONS": 32,
-      "APPLIED_VIA_DIRECT_EMAIL": 20,
+      "APPLIED_VIA_DIRECT_EMAIL": 21,
       "APPLIED": 13,
       "TEST_RECORD": 24,
       "UNSUBMITTED_TEST_MOCK": 17,
-      "DISQUALIFIED_DURING_AUDIT": 27,
+      "DISQUALIFIED_DURING_AUDIT": 32,
       "TEST_DUPLICATE_PRUNED": 3,
       "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 1,
       "NOT_INTERESTED_BY_USER": 2,
@@ -27,15 +27,15 @@
     },
     "by_domain": {
       "flutter": 4,
-      "full_stack": 61,
-      "game_dev": 5,
+      "full_stack": 65,
+      "game_dev": 6,
       "rust_blockchain": 2,
       "mobile": 2,
       "fullstack": 2,
-      "ai_ml": 14
+      "ai_ml": 15
     },
     "disqualification_reasons": {
-      "Out of scope": 350,
+      "Out of scope": 357,
       "Requires > 1 yr exp": 35,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
@@ -43,15 +43,15 @@
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 590
+        "count": 597
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 539
+        "count": 546
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 35
+        "count": 36
       },
       {
         "stage": "Action Needed (Captcha Gate)",
@@ -59,14 +59,14 @@
       },
       {
         "stage": "Dispatched & Submitted",
-        "count": 32
+        "count": 33
       }
     ],
     "chart_channels": {
       "LinkedIn Easy Apply": 11,
-      "Direct Recruiter Email": 23,
+      "Direct Recruiter Email": 24,
       "Company ATS Portal": 3,
-      "Closed / Inactive Audits": 35
+      "Closed / Inactive Audits": 36
     }
   },
   "applications": [
@@ -4571,6 +4571,204 @@
       "applied_at": "2026-12-28T11:31:52.959507",
       "updated_at": "2026-12-28T11:31:52.959507",
       "created_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "Direct Recruiter Email (LinkedIn Post)",
+      "title": "VR Developer Intern",
+      "company": "Stingray Technologies (Pvt) Ltd",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541157841487880192",
+      "description": "VR Developer Intern at Stingray Technologies (Pvt) Ltd (Bahria University PMSTP, National Stadium Road, Karachi; Unity/VR simulation internship). Live direct email dispatched to info@stingraytec.com with Game Developer CV attached.",
+      "domain": "game_dev",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - Game Developer.pdf",
+      "cover_letter": "Dear Stingray Technologies Hiring Team,\n\nI am writing to express my strong interest in the **VR Developer Intern** opportunity at **Stingray Technologies (Pvt) Ltd** in Karachi, as recently shared on LinkedIn.\n\nI am a **BS Software Engineering graduate from Iqra University, Karachi**, with hands-on experience in **Unity (C#)** game and interactive 3D/simulation development, alongside cross-platform software engineering. I am passionate about building immersive, responsive virtual reality experiences and optimizing real-time 3D performance.\n\n**Key Highlights:**\n- **Unity & C# Development:** Experience developing interactive gameplay mechanics, 3D environments, physics interactions, UI systems, and performance-optimized builds in Unity.\n- **Software Engineering Foundation:** Strong grasp of object-oriented programming, clean architecture, version control (Git/GitHub), and collaborative agile workflows.\n- **Location & Availability:** Based in Karachi and available to join immediately.\n\nI have attached my Game & Unity Developer CV (`Areeb Azhar - Game Developer.pdf`) for your review. You can also view my projects on GitHub: https://github.com/AREEB-AZHAR\n\nThank you for your time and consideration. I would welcome the opportunity to discuss how I can contribute to Stingray Technologies' VR initiatives.\n\nBest regards,  \n**Areeb Azhar**  \nBS Software Engineering Graduate | Unity & Software Developer  \nKarachi, Pakistan  \nEmail: areebazhar3@gmail.com  \nPhone: +92 301 2343423  \nGitHub: https://github.com/AREEB-AZHAR",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": "info@stingraytec.com",
+      "alt_subject": "Application: VR Developer Intern (Karachi) - Areeb Azhar",
+      "confirmation_id": "1a2bfc3693773f7c",
+      "verification_status": "VERIFIED_GMAIL_SENT",
+      "verification_details": "Live email dispatched via Gmail API to info@stingraytec.com with Areeb Azhar - Game Developer.pdf attached. Verified Gmail Message ID: 1a2bfc3693773f7c.",
+      "id": "job_144",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_144/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_144/post_submit.png"
+    },
+    {
+      "source": "LinkedIn Live Audit",
+      "title": "Graduate Trainee Program 2027",
+      "company": "Softech Worldwide (VIDIZMO)",
+      "location": "Karachi Division, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4505694951/",
+      "description": "Disqualified after live JD inspection: Explicitly states 'You're in your final year: 7th or 8th semester. Graduates and students in earlier semesters aren't eligible for this.' Candidate is already a BS Software Engineering graduate.",
+      "domain": "ai_ml",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb Azhar - AI Resume PDF.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "DISQUALIFIED_DURING_AUDIT",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-SOF-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_145",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_145/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_145/post_submit.png"
+    },
+    {
+      "source": "LinkedIn Live Audit",
+      "title": "SQA Analyst",
+      "company": "Contour Software",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4505488607/",
+      "description": "Disqualified after live JD inspection: Requires 3 to 5 years of experience in manual and automated software testing.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "DISQUALIFIED_DURING_AUDIT",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-CON-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_146",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_146/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_146/post_submit.png"
+    },
+    {
+      "source": "LinkedIn Live Audit",
+      "title": "Enterprise IT Analyst",
+      "company": "Contour Software",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4505482548/",
+      "description": "Disqualified after live JD inspection: Requires 5+ years of enterprise IT experience.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "DISQUALIFIED_DURING_AUDIT",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-CON-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_147",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_147/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_147/post_submit.png"
+    },
+    {
+      "source": "LinkedIn Live Audit",
+      "title": "Associate Quality Engineer Haier Pakistan Lahore",
+      "company": "Haier Pakistan (via pakcareers.pk)",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4506644562/",
+      "description": "Disqualified after live JD inspection: Requires 3 years of QA experience.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "DISQUALIFIED_DURING_AUDIT",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-HAI-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_148",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_148/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_148/post_submit.png"
+    },
+    {
+      "source": "LinkedIn Live Audit",
+      "title": "Full Stack Developer",
+      "company": "Ibtidah Solutions",
+      "location": "Lahore, Punjab, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4503812577/",
+      "description": "Disqualified after live JD inspection: Requires 2 years experience AND posting is closed (no longer accepting applications).",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "DISQUALIFIED_DURING_AUDIT",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-IBT-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_149",
+      "applied_at": "2026-12-29T08:07:33.507583",
+      "updated_at": "2026-12-29T08:07:33.507583",
+      "created_at": "2026-12-29T08:07:33.507583",
+      "pre_submit_snapshot": "/proofs/job_149/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_149/post_submit.png"
     }
   ],
   "scanned": [
@@ -13408,6 +13606,69 @@
       "url": "https://www.linkedin.com/jobs/view/4503194403/",
       "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
       "scanned_at": "2026-12-28T11:31:52.959507"
+    },
+    {
+      "source": "LinkedIn Feed Alert",
+      "title": "VR Developer Intern",
+      "company": "Stingray Technologies (Pvt) Ltd",
+      "location": "Karachi, Pakistan",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541157841487880192",
+      "status": "APPLIED_VIA_DIRECT_EMAIL",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "LinkedIn Job Alert",
+      "title": "Enterprise IT Analyst",
+      "company": "Contour Software",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://www.linkedin.com/jobs/view/4505482548/",
+      "status": "DISQUALIFIED_SENIOR_EXPERIENCE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "Indeed Job Match",
+      "title": "Software Engineer (SWE) - On Site",
+      "company": "Ambas International",
+      "location": "Karachi, Pakistan",
+      "url": "indeed:msg:1a2bf77571b32a10",
+      "status": "PENDING_HUB_BROWSER_QUEUE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "Indeed Job Match",
+      "title": "InfoSec Trainee",
+      "company": "HBL",
+      "location": "Pakistan",
+      "url": "indeed:msg:1a2b52c907c41fdf",
+      "status": "PENDING_HUB_BROWSER_QUEUE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "CRM & PHP Developer Intern",
+      "company": "Staffviz Systems Private Limited",
+      "location": "Lahore, Pakistan",
+      "url": "glassdoor:msg:1a2bae9091f0403a:staffviz",
+      "status": "PENDING_HUB_BROWSER_QUEUE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "Glassdoor Job Alert",
+      "title": "CRM and PHP Developer Intern",
+      "company": "CrecenTech Systems Private Limited",
+      "location": "Lahore, Pakistan",
+      "url": "glassdoor:msg:1a2bae9091f0403a:crecentech",
+      "status": "PENDING_HUB_BROWSER_QUEUE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
+    },
+    {
+      "source": "LinkedIn Feed Alert",
+      "title": "Android Developer Intern",
+      "company": "Nabila A. (LinkedIn Post)",
+      "location": "Pakistan",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537559572757229568",
+      "status": "PENDING_HUB_BROWSER_QUEUE",
+      "scanned_at": "2026-12-29T08:07:33.507583"
     }
   ],
   "candidate": {
