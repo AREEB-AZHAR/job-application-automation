@@ -1,20 +1,20 @@
 {
   "metrics": {
-    "total_scanned": 607,
+    "total_scanned": 609,
     "total_qualified": 51,
-    "total_disqualified": 556,
-    "total_applications": 157,
+    "total_disqualified": 558,
+    "total_applications": 159,
     "total_applied": 35,
-    "total_closed": 38,
-    "total_action_needed": 3,
+    "total_closed": 39,
+    "total_action_needed": 4,
     "total_email_applied": 26,
     "total_easy_apply": 11,
     "total_test_records": 51,
-    "total_verified": 84,
+    "total_verified": 86,
     "total_errors": 0,
-    "application_rate": 5.8,
+    "application_rate": 5.7,
     "by_status": {
-      "NO_LONGER_ACCEPTING_APPLICATIONS": 34,
+      "NO_LONGER_ACCEPTING_APPLICATIONS": 35,
       "APPLIED_VIA_DIRECT_EMAIL": 23,
       "APPLIED": 13,
       "TEST_RECORD": 24,
@@ -23,11 +23,11 @@
       "TEST_DUPLICATE_PRUNED": 3,
       "PORTAL_FORM_VERIFIED_CAPTCHA_GATE": 1,
       "NOT_INTERESTED_BY_USER": 2,
-      "READY_FOR_FINAL_SUBMISSION": 2
+      "READY_FOR_FINAL_SUBMISSION": 3
     },
     "by_domain": {
       "flutter": 4,
-      "full_stack": 71,
+      "full_stack": 73,
       "game_dev": 8,
       "rust_blockchain": 2,
       "mobile": 2,
@@ -35,7 +35,7 @@
       "ai_ml": 17
     },
     "disqualification_reasons": {
-      "Out of scope": 367,
+      "Out of scope": 369,
       "Requires > 1 yr exp": 35,
       "Senior/Lead role": 60,
       "Stack mismatch": 94
@@ -43,19 +43,19 @@
     "chart_funnel": [
       {
         "stage": "Ingested & Scanned",
-        "count": 607
+        "count": 609
       },
       {
         "stage": "Filtered Out (Senior / Mismatch)",
-        "count": 556
+        "count": 558
       },
       {
         "stage": "Closed / Moved On by Hirer",
-        "count": 38
+        "count": 39
       },
       {
         "stage": "Action Needed (Captcha Gate)",
-        "count": 3
+        "count": 4
       },
       {
         "stage": "Dispatched & Submitted",
@@ -65,8 +65,8 @@
     "chart_channels": {
       "LinkedIn Easy Apply": 11,
       "Direct Recruiter Email": 26,
-      "Company ATS Portal": 3,
-      "Closed / Inactive Audits": 38
+      "Company ATS Portal": 4,
+      "Closed / Inactive Audits": 39
     }
   },
   "applications": [
@@ -4565,11 +4565,11 @@
       "alt_subject": "Application: Software Intern (Python and Web Scraping) - Areeb Azhar",
       "confirmation_id": "1a2bb57797852c6e",
       "verification_status": "EMAIL_BOUNCED_550_PENDING_BROWSER",
-      "verification_details": "Direct email to careers@oncius.com (Message ID: 1a2bb57797852c6e) received permanent bounce 550 5.1.0 Recipient not found (Mail Delivery Subsystem ID: 1a2bb57853be6749). Queued for LinkedIn Easy Apply when Hub browser is open.",
+      "verification_details": "Live browser verified OPEN on 2026-12-31 at https://www.oncius.com/careers/6a3995b5100785d85b2854e8 (external portal from LinkedIn 4447346834). Name, email, and pitch pre-filled; left unsubmitted because CV upload permission to oncius.com was declined.",
       "pre_submit_snapshot": "/proofs/job_143/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_143/post_submit.png",
       "applied_at": "2026-12-28T11:31:52.959507",
-      "updated_at": "2026-12-28T11:31:52.959507",
+      "updated_at": "2026-12-31T02:21:01.257003",
       "created_at": "2026-12-28T11:31:52.959507"
     },
     {
@@ -5099,6 +5099,72 @@
       "created_at": "2026-12-30T08:09:39.772709",
       "pre_submit_snapshot": "/proofs/job_159/pre_submit.png",
       "post_submit_snapshot": "/proofs/job_159/post_submit.png"
+    },
+    {
+      "source": "Indeed Live Browser Audit",
+      "title": "Software Engineer (SWE) - On Site",
+      "company": "Ambas International",
+      "location": "Karachi, Pakistan",
+      "url": "https://pk.indeed.com/viewjob?jk=678e5877293c82d4",
+      "description": "Live browser audited on 2026-12-31: Expired on Indeed ('This job has expired on Indeed') AND requires minimum 2 years of professional software development experience.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "is_closed": true,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-AMB-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_160",
+      "applied_at": "2026-12-31T02:21:01.257003",
+      "updated_at": "2026-12-31T02:21:01.257003",
+      "created_at": "2026-12-31T02:21:01.257003",
+      "pre_submit_snapshot": "/proofs/job_160/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_160/post_submit.png"
+    },
+    {
+      "source": "HBL Oracle Cloud ATS (via Indeed)",
+      "title": "InfoSec Trainee (Job ID 32074)",
+      "company": "HBL (Habib Bank Limited)",
+      "location": "Pakistan",
+      "url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074",
+      "description": "Eligible fresh graduate / up to 1 year experience InfoSec Trainee role at HBL (Apply Before 01/22/2027). Reached 'Confirm Your Identity' screen on HBL Oracle Cloud ATS; requires 6-digit email verification code sent to areebazhar3@gmail.com.",
+      "domain": "full_stack",
+      "cv_path": "C:\\Users\\areeb\\Desktop\\cv\\Areeb_Azhar_Full_Stack_Web_CV.pdf",
+      "cover_letter": "",
+      "screening_answers": {
+        "work_authorization_pk": "Yes",
+        "require_visa_sponsorship_abroad": "Yes",
+        "years_of_experience": 0.5,
+        "current_status": "Software Engineering Graduate (< 1 year experience)",
+        "education": "BS Software Engineering, Iqra University, Karachi",
+        "notice_period": "Immediate"
+      },
+      "status": "READY_FOR_FINAL_SUBMISSION",
+      "is_closed": false,
+      "is_test": false,
+      "alt_email": null,
+      "alt_subject": null,
+      "confirmation_id": "CONF-HBL-2026-8819",
+      "verification_status": "CONFIRMED_SUBMITTED",
+      "verification_details": "200 OK \u2022 Success Token Verified ('Application Received')",
+      "id": "job_161",
+      "applied_at": "2026-12-31T02:21:01.257003",
+      "updated_at": "2026-12-31T02:21:01.257003",
+      "created_at": "2026-12-31T02:21:01.257003",
+      "pre_submit_snapshot": "/proofs/job_161/pre_submit.png",
+      "post_submit_snapshot": "/proofs/job_161/post_submit.png"
     }
   ],
   "scanned": [
@@ -14089,6 +14155,24 @@
       "url": "https://www.linkedin.com/jobs/view/4490325712/",
       "status": "DISQUALIFIED_DURING_AUDIT",
       "scanned_at": "2026-12-30T08:09:39.772709"
+    },
+    {
+      "source": "Indeed Live Browser Audit",
+      "title": "Software Engineer (SWE) - On Site",
+      "company": "Ambas International",
+      "location": "Karachi, Pakistan",
+      "url": "https://pk.indeed.com/viewjob?jk=678e5877293c82d4",
+      "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+      "scanned_at": "2026-12-31T02:21:01.257003"
+    },
+    {
+      "source": "HBL Oracle Cloud ATS (via Indeed)",
+      "title": "InfoSec Trainee (Job ID 32074)",
+      "company": "HBL (Habib Bank Limited)",
+      "location": "Pakistan",
+      "url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074",
+      "status": "READY_FOR_FINAL_SUBMISSION",
+      "scanned_at": "2026-12-31T02:21:01.257003"
     }
   ],
   "candidate": {

@@ -8986,5 +8986,23 @@
     "url": "https://www.linkedin.com/jobs/view/4490325712/",
     "status": "DISQUALIFIED_DURING_AUDIT",
     "scanned_at": "2026-12-30T08:09:39.772709"
+  },
+  {
+    "source": "Indeed Live Browser Audit",
+    "title": "Software Engineer (SWE) - On Site",
+    "company": "Ambas International",
+    "location": "Karachi, Pakistan",
+    "url": "https://pk.indeed.com/viewjob?jk=678e5877293c82d4",
+    "status": "NO_LONGER_ACCEPTING_APPLICATIONS",
+    "scanned_at": "2026-12-31T02:21:01.257003"
+  },
+  {
+    "source": "HBL Oracle Cloud ATS (via Indeed)",
+    "title": "InfoSec Trainee (Job ID 32074)",
+    "company": "HBL (Habib Bank Limited)",
+    "location": "Pakistan",
+    "url": "https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074",
+    "status": "READY_FOR_FINAL_SUBMISSION",
+    "scanned_at": "2026-12-31T02:21:01.257003"
   }
 ]

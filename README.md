@@ -31,7 +31,12 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
   - **HBL — InfoSec Trainee** (Pakistan, Indeed `1a2b52c907c41fdf`)
   - **Staffviz Systems** & **CrecenTech Systems** (CRM & PHP Developer Interns, Lahore, Glassdoor `1a2bae9091f0403a`)
   - **Nabila A. — Android Developer Intern** (`https://www.linkedin.com/feed/update/urn:li:activity:7537559572757229568`)
-- **Updated Live Dashboard Metrics**: **36 Genuine Applications Submitted** (`13` portal + `23` direct email), **3 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`, `Oncius`), **34 Closed Audits**, **607 Opportunities Analyzed** (`157` tracked records).
+- **Live Hub Browser Queue Pass (December 31, 2026)**:
+  - **Oncius — Software Intern (`job_143`)**: Verified OPEN at `https://www.oncius.com/careers/6a3995b5100785d85b2854e8`; pre-filled name, email, and pitch, and left unsubmitted after file upload permission to `oncius.com` was declined.
+  - **Ambas International — Software Engineer (SWE) - On Site (`job_160`)**: Verified **EXPIRED** on Indeed (`jk=678e5877293c82d4`) and requires minimum `2 years` experience -> logged as `NO_LONGER_ACCEPTING_APPLICATIONS`.
+  - **HBL (Habib Bank Limited) — InfoSec Trainee (`job_161`, Job ID `32074`)**: Verified **OPEN & ELIGIBLE** (`fresh graduate / <= 1 yr`, Apply Before `01/22/2027`) on HBL Oracle Cloud (`https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074`); paused at the 6-digit email verification code step -> logged as `READY_FOR_FINAL_SUBMISSION`.
+  - **Nabila A. — Android Developer Intern (`urn:li:activity:7537559572757229568`)**: Verified Remote/Lahore (`0–1 yr`), no email or external link posted (LinkedIn DM only).
+- **Updated Live Dashboard Metrics**: **36 Genuine Applications Submitted** (`13` portal + `23` direct email), **4 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`, `Oncius`, `HBL InfoSec Trainee`), **35 Closed Audits**, **609 Opportunities Analyzed** (`159` tracked records).
 
 ### 🌟 Previous Autonomous Pipeline Run (December 29, 2026 — Morning Dispatch)
 - **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
