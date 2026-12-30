@@ -13,7 +13,27 @@ An autonomous, developer-grade job discovery and direct application dispatch eng
 
 ## 🚀 Accomplishments & Real Live Application Dispatch
 
-### 🌟 Latest Autonomous Pipeline Run (December 29, 2026 — Morning Dispatch)
+### 🌟 Latest Autonomous Pipeline Run (December 30, 2026 — Morning Dispatch)
+- **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
+  - **0 genuine new return offers / job offers / interview invites** in the last 14 days (strictly ignored `CodeAlpha Internships` per user scam-exclusion rule and promotional LinkedIn Premium offers).
+  - **0 new rejections**, **0 new Indeed Apply confirmations**, and **0 new Mail Delivery Subsystem bounces** (yesterday's `Stingray Technologies` email `1a2bfc3693773f7c` delivered cleanly; prior `careers@oncius.com` bounce `1a2bb57853be6749` remains reconciled on `job_143`).
+- **Channel 1 — 2 Verified Live Direct Recruiter Email Submissions (`job_150`–`job_151`)**:
+  - **SabaSoft Games Studio — Game Developers | PAID INTERNSHIP (`job_150`)**: Verified live on LinkedIn (`4505311110`, Johar Town, Lahore, `0–1 Year`, fresh graduates encouraged, PKR 30,000/mo 3-month paid internship with full-time conversion) -> Dispatched tailored Unity/C# cover letter + `Areeb Azhar - Game Developer.pdf` to `hr@sabasoftgames.com` (**Verified Sent Message ID: `1a2c4eb592ce3aa0`**, 0 bounces, `data/proofs/job_150/`).
+  - **DevEnvoy — Junior Software Engineer (`job_151`)**: Sourced from LinkedIn Dec 29 hiring trends alert (`1a2c23a64b99fdd0`, `f_C=92806446`, Lahore) -> Dispatched tailored Full-Stack cover letter + `Areeb_Azhar_Full_Stack_Web_CV.pdf` to `query@devenvoy.com` (**Verified Sent Message ID: `1a2c4ebec8177c05`**, 0 bounces, `data/proofs/job_151/`).
+- **2 Closed Posting Audits (`job_152`, `job_158`) & 6 Strict Live JD Disqualifications (`job_153`–`job_157`, `job_159`)**:
+  - Audited **CLOSED** (`NO_LONGER_ACCEPTING_APPLICATIONS`): **Remotefolio — Full Stack Developer | $65-$120/hr Remote** (`4505243063`, closed + Mid-Senior) and **SkyPlay Media — Android Game Engineer (Reverse Engineering)** (`4504711375`, closed).
+  - Strictly disqualified after live JD inspection: **Systems Limited — Full Stack Engineer (Python, React & AI/ML)** (`4499228950`, `5–7 yrs`), **Envobyte — Applied AI Engineer** (`4505909858`, `3 yrs`), **BYD Pakistan — Manager Web Developer** (`4506126879`, Manager / `7+ yrs`), **10Pearls — Software Consultant - React** (`4507068161`, `2–4 yrs`), **Eurus Technologies — Python Django Developer** (`4505010409`, `2+ yrs`), **Soliton Technologies — ML Engineer/Sr ML Engineer** (`4490325712`, `2 yrs`), plus non-engineering/senior roles (`Tetra Pak`, `Nayatel`, `Nextbridge`, `Disrupt.com`, `Fulcrum`, `Watts & Luxes`, `DBS Solutions`).
+  - Deduplicated **Careem** (`4455407005`, `NOT_INTERESTED_BY_USER`), **VIDIZMO Graduate Trainee 2027** (already disqualified `job_145`), and **Contour Software Trainee** (already applied `job_138`).
+- **Pending In-App Browser Queue** (background/scheduled run had no Hub window attached for `webview_browser`):
+  - **Oncius — Software Intern** (Islamabad, Python/Web Scraping/AI, Fresh Grad eligible): `https://www.linkedin.com/jobs/view/4447346834/`
+  - **SabaSoft Games Studio — Game Developers | PAID INTERNSHIP** (Optional Easy Apply follow-up; direct email already sent): `https://www.linkedin.com/jobs/view/4505311110/`
+  - **Ambas International — Software Engineer (SWE) - On Site** (Karachi, Indeed `1a2bf77571b32a10`)
+  - **HBL — InfoSec Trainee** (Pakistan, Indeed `1a2b52c907c41fdf`)
+  - **Staffviz Systems** & **CrecenTech Systems** (CRM & PHP Developer Interns, Lahore, Glassdoor `1a2bae9091f0403a`)
+  - **Nabila A. — Android Developer Intern** (`https://www.linkedin.com/feed/update/urn:li:activity:7537559572757229568`)
+- **Updated Live Dashboard Metrics**: **36 Genuine Applications Submitted** (`13` portal + `23` direct email), **3 Action Needed / Portals** (`Soliton Technologies`, `WTechX AI & Robotics`, `Oncius`), **34 Closed Audits**, **607 Opportunities Analyzed** (`157` tracked records).
+
+### 🌟 Previous Autonomous Pipeline Run (December 29, 2026 — Morning Dispatch)
 - **Inbox Audit (Return Offers, Interviews, Confirmations & Bounces)**:
   - **0 genuine new return offers / job offers / interview invites** in the last 14 days (strictly ignored `CodeAlpha Internships` per user scam-exclusion rule).
   - **0 new rejections** and **0 new Indeed Apply confirmations** in the last 7 days.
